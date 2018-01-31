@@ -1,7 +1,7 @@
 **Entwurf für einen Online Fragebogen im Projekt MetaOpenData**
 **- Befragung von Nutzern der Daten und Metadaten des BMVI und seines Geschäftsbereichs -**
 
-**Stand: 29.01.18Attached Files related to WIKI**
+**Stand: 29.01.18**
 
 ***
 
@@ -28,20 +28,23 @@ _[Was sind die Herausforderungen: Auffindbarkeit, Erstellung der Metadaten. Im B
 
 Die Erstellung und vor allem die Pflege der hier benötigten Metadaten ist jedoch sehr kosten-, arbeits- und zeitintensiv. Umfassend und aktuell Metadaten ermöglichen das  Auffinden der eigentlichen Daten durch die Anwender in Fachportalen wie bspw. Das offene Datenportal mCLOUD (Link) des Bundesministerium für Verkehr und digitale Infrastruktur (BMVI) oder Geoportal.de (Link). Jedoch bieten die oft sehr technischen Metadaten nicht immer Anwendungsfall spezifische BlaBla die das Auffinden von geeigneten Daten erschweren können. 
 
+
 _[Die Lösung: Es gibt ein Projekt im Kontext mFUND]_
 
 Vor diesem Hintergrund fördert das BMVI das Projekt MetaOpenData (Link), an welchem Sopra Steria AG und  mundialis GmbH & Co KG beteiligt sind. Dies geschieht im Rahmen der Forschungsinitiative mFUND (Modernitätsfonds, Link) mit dem das BMVI seit 2016 Forschungs- und Entwicklungsprojekte rund um digitale datenbasierte Anwendungen für die Mobilität 4.0. fördert. 
 
-→ Gedanke hier: BMVI nennen, informieren über das Vorhaben „Umfrage“, Ansprechen von Projektpartnern.
+
+_[Gedanke hier: BMVI nennen, informieren über das Vorhaben „Umfrage“, Ansprechen von Projektpartnern.]_
 
 Das Projekt MetaOpenData hat zum Ziel, Wege aufzuzeigen, wie ein dynamisches und automatisiertes Ableiten von Metainformationen aus vorhandenen Daten ermöglicht werden kann. Das Gesamtziel des Vorhabens im Rahmen einer Machbarkeitsstudie ist die Verbesserung der Auffindbarkeit von Daten aus dem Geschäftsbereich des BMVI.
 
-Ziel der Umfrage
+
+_[Ziel der Umfrage]_
 
 Um die Nutzeranforderungen an die Metadaten besser zu berücksichtigen, führen Sopra Steria AG und  mundialis GmbH & Co KG im durch das BMVI geförderte Projekt eine Umfrage durch.
 
 
-Was bringt es dem Leser, die Umfrage auszufüllen?
+_[Was bringt es dem Leser, die Umfrage auszufüllen?]_
 
 - Argument für den Nutzer: Beitrag zur Schaffung von Methode und Verfahren für eine besseres Auffinden von Daten für die eigene Anwendung
 
@@ -49,7 +52,9 @@ Was bringt es dem Leser, die Umfrage auszufüllen?
 
 Die Umfrage besteht aus drei Teilen: im ersten Teil können Sie (freiwillig) Angaben zu der Art Ihrer Organisation und Ihrer Arbeit bzw. Vorkenntnisse in der Nutzung von Metadaten machen. Ihre Angaben werden vertraulich behandelt und anonym ausgewertet. Eine Rückverfolgung Ihrer Identität oder Ihrer Institution ist daher nicht möglich. Im zweiten Teil können Sie uns mitteilen, welche Art von Daten Sie nutzen und im dritten Teil schließlich können Sie Angaben über die Nutzung von und Ihre Anforderungen an Metadaten machen.
 
-Fragen: 
+**Fragen: **
+
+_[Fokus könnte auf 2-3 Frageblöcken liegen (1) Angaben zu den Befragten, (2) Datennutzung, (3) Metadaten]_
 
     1. Fragen zur Nutzergruppe
         i. Zu welcher Nutzerkategorie gehören Sie
@@ -59,15 +64,17 @@ Fragen:
             ▪ Forschung
             ▪ Privat
             ▪ Sonstige
+            ▪ Keine Angabe
         ii. Wie schätzen Sie Ihre eigen Erfahrung hinsichtlich der Nutzung von Geodaten ein?
             ▪ Anfänger
             ▪ Fortgeschritten
             ▪ Profi
-            ▪ Keine Ahnung
+            ▪ Keine Angabe
+       iii. Weitere?
 
 
-    2. Fragen zur Nutzung von Daten und Metadaten
-        i. Nutzen Sie Daten aus dem Geschäftsbereioch des BMVI (mCLOUD)
+    2. Fragen zur Nutzung von Daten
+        i. Nutzen Sie Daten aus dem Geschäftsbereich des BMVI (mCLOUD)
             ▪ Welche Themen?
             ▪ Welche Datentypen?
                 1. Raster
@@ -80,7 +87,7 @@ Fragen:
             ▪ Sentinel 1?
             ▪ Sentinel 2?
             ▪ Sentinel 3?
-        iii. Copernicus Marine Environment Monitoring Service (http://marine.copernicus.eu/)?
+        iii. Nutzen Sie Daten des Copernicus Marine Environment Monitoring Service (http://marine.copernicus.eu/)?
             ▪ Welche Themen?
             ▪ Welche Datentypen?
                 1. Raster
@@ -91,11 +98,11 @@ Fragen:
                 6. Weitere (eigene Angaben)
 
 
-    3. Fragen zu Anforderungen an Metadaten (eigene Kategorie oder jeweils zu den Fragen bei 2i und 2ii?)
+    3. Fragen zu Anforderungen an Metadaten
         i. Pflegen Sie Metadaten?
             ▪ Nein
             ▪ Ja
-                1. Ggf. freies Eingabefeld mit Textfeld (Kann die Metadateneingabe verbesser werden?)
+                1. Ggf. freies Eingabefeld mit Textfeld (Kann die Metadateneingabe verbessert werden?)
         ii. Nutzen Sie Metadaten?
             ▪ Nein
             ▪ Ja
@@ -103,7 +110,10 @@ Fragen:
                     1. Zum Auffinden von Daten über Portale wie GDI-DE oder mCLOUD
                     2. Zur Analyse der Daten
                     3. Weitere (Eigene Angaben)
-        iii. Welche der in den Metadaten vorhandenen Zusatzinformationen interessieren Sie? [Man könnte hier auch erfragen: Wie wichtig ist Ihnen diese Info auf einer Skala von xx bis yy]
+        iii. Welche der in den Metadaten vorhandenen Zusatzinformationen interessieren Sie? 
+
+_[Man könnte hier auch erfragen: Nennen Sie die 5 wichtigsten aus Ihrer Sicht, die u.g. Kategiorien könnte man als Vorschläge angeben, plus den Befragten durch offene Textfelder eigene Angaben machen lassen]_
+
             ▪ Name des Datensatzes
             ▪ Datenqualität (Genauigkeit, räumlich, zeitlich, inhaltlich)
             ▪ Informationen zur räumlichen Auflösung der Daten

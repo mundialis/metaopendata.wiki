@@ -47,4 +47,13 @@ Datentypen/Zugriff:
 * Dateidownload
 
 Metadaten i.d. mCLOUD:
-* 
+* Bereitgestellt durch
+* Nutzungsbestimmung/Lizenz
+* Downloads
+
+Zu Sentinel Daten:
+* Sensor
+* Repeat rate
+* Launch date
+* Archiving start date
+* Mission Status

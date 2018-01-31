@@ -1,8 +1,6 @@
 **Entwurf für einen Online Fragebogen im Projekt MetaOpenData**
 **- Befragung von Nutzern der Daten und Metadaten des BMVI und seines Geschäftsbereichs -**
 
-**Stand: 29.01.18**
-
 ***
 
 **Ziel**:

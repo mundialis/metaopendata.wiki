@@ -14,13 +14,16 @@ Thematisch umfasst das Portfolio:
 * Nährstoffe
 * Primärproduktion
 * Reflektanz
-* Meereisbedeckung und Meereisdrift
+* Meereisbedeckung 
+* Meereisdrift
 * Meeresspiegelhöhe
+* Mixed layer thickness
 
-Datentypen:
-* 
+Datentypen/Zugriff:
+* WMS
+
 Metadaten:
-* 
+* Beispiel: http://cmems-resources.cls.fr/?option=com_csw&view=details&tab=info&product_id=GLOBAL_ANALYSIS_FORECAST_PHYS_001_015&format=xml 
 
 ***
 Auf dem Portal **mCLOUD** (https://www.mcloud.de/) befindet sich ein Überblick zu Daten aus dem BMVI Geschäftsbereich zu folgenden Themen:
@@ -30,3 +33,9 @@ Auf dem Portal **mCLOUD** (https://www.mcloud.de/) befindet sich ein Überblick 
 * Bahn
 * Infrastruktur
 * Luft- und Raumfahrt
+
+Datentypen/Zugriff:
+* WMS
+
+Metadaten:
+* 

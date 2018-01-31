@@ -19,6 +19,7 @@ Befragung von Nutzern der Daten und Metadaten des BMVI und seines Geschäftsbere
 
 **Einleitender Text für die Online Umfrage (um die Befragten zu informieren und über die Ziele der Umfrage in Kenntnis zu setzen)**:
 
+
 _[Worum geht’s: Metadaten]_
 
 Metadaten sind Informationen, die die Merkmale der eigentlichen Datensätze, bspw. Von Geofachdaten oder Satellitenbildern beschreiben. Mit Metadaten erfahren Nutzer mehr über xxx und yyy, und Metadaten ermöglichen das einfacherer Auffinden der eigentlichen Daten im Internet. Wichtig ist, dass die Metadaten eine hohe Qualität und damit verbunden auch eine hohe Aktualität besitzen. Nur so kann gewährleistet werden, dass die Fachdaten im jeweiligen Suchkontext auch gefunden werden.
@@ -52,7 +53,9 @@ _[Was bringt es dem Leser, die Umfrage auszufüllen?]_
 
 Die Umfrage besteht aus drei Teilen: im ersten Teil können Sie (freiwillig) Angaben zu der Art Ihrer Organisation und Ihrer Arbeit bzw. Vorkenntnisse in der Nutzung von Metadaten machen. Ihre Angaben werden vertraulich behandelt und anonym ausgewertet. Eine Rückverfolgung Ihrer Identität oder Ihrer Institution ist daher nicht möglich. Im zweiten Teil können Sie uns mitteilen, welche Art von Daten Sie nutzen und im dritten Teil schließlich können Sie Angaben über die Nutzung von und Ihre Anforderungen an Metadaten machen.
 
-**Fragen: **
+***
+
+**Fragen:**
 
 _[Fokus könnte auf 2-3 Frageblöcken liegen (1) Angaben zu den Befragten, (2) Datennutzung, (3) Metadaten]_
 

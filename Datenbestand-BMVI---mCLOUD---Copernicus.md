@@ -23,12 +23,14 @@ Datentypen/Zugriff:
 * WMS
 * Datendownload
 
-Metadaten:
+Metadaten im CMEMS Portal:
 * Beispiel Metadaten als *.XML: http://cmems-resources.cls.fr/?option=com_csw&view=details&tab=info&product_id=GLOBAL_ANALYSIS_FORECAST_PHYS_001_015&format=xml 
 * Beispiel Dateninformationsblatt als *.pdf: http://cmems-resources.cls.fr/?option=com_csw&view=details&tab=info&product_id=GLOBAL_ANALYSIS_FORECAST_PHYS_001_015&format=docpdf
 
 ***
-Auf dem Portal **mCLOUD** (https://www.mcloud.de/) befindet sich ein Überblick zu Daten aus dem BMVI Geschäftsbereich zu folgenden Themen:
+Auf dem Portal **mCLOUD** (https://www.mcloud.de/) befindet sich ein Überblick zu Daten aus dem BMVI Geschäftsbereich. 
+
+Thematisch umfasst das Portfolio:
 * Klima und Wetter
 * Straßen
 * Wasserstraßen und Gewässer
@@ -44,5 +46,5 @@ Datentypen/Zugriff:
 * FTP
 * Dateidownload
 
-Metadaten:
+Metadaten i.d. mCLOUD:
 * 

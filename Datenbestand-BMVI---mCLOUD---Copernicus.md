@@ -3,11 +3,17 @@ Die Fachkoordination in DEU für den **Copernicus Marine Environment Monitoring 
 Folgende Daten bietet der CMEMS: [CMEMS Online-Katalog](http://marine.copernicus.eu/wp-content/uploads/catalogue-cmems.pdf)
 
 Thematisch umfasst das Portfolio:
-* Strömung
+* Strömungsgeschwindigkeit
 * Temperatur
 * Salzgehalt
 * Seegang und Wind
-* Wasserfärbung (Chlorophyll/Algen)
+* Wasserfärbung/Trübung
+* Chlorophyll
+* Plankton
+* Sauerstoff
+* Nährstoffe
+* Primärproduktion
+* Reflektanz
 * Meereisbedeckung und Meereisdrift
 * Meeresspiegelhöhe
 
@@ -17,7 +23,7 @@ Metadaten:
 * 
 
 ***
-Auf dem Portal **mCLOUD** (https://www.mcloud.de/) befinden sich Daten aus dem BMVI Geschäftsbereich zu folgenden Themen:
+Auf dem Portal **mCLOUD** (https://www.mcloud.de/) befindet sich ein Überblick zu Daten aus dem BMVI Geschäftsbereich zu folgenden Themen:
 * Klima und Wetter
 * Straßen
 * Wasserstraßen und Gewässer

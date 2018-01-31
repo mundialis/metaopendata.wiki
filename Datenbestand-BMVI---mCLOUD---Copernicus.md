@@ -87,6 +87,8 @@ Zu Sentinel Daten (beziehen sich auf mCLOUD auf das jew. Sensorsystem, NICHT auf
 
 Weitere Informationen zu den Sentinel-2 (optical) und 1 (radar) metadata *.xml files:
 
+_[Wird noch aufbereitet]_
+
 https://sentinel.esa.int/documents/247904/349490/S2_MSI_Product_Specification.pdf
 und
 

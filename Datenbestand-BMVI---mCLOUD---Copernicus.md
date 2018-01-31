@@ -41,15 +41,19 @@ Thematisch umfasst das Portfolio:
 Datentypen/Zugriff:
 * WMS
 * WFS
-* AtomFeed
-* Portal
+* atomfeed
+* portal
 * FTP
-* Dateidownload
+* api
+* sos
+* wmts
+* dateidownload
 
 Metadaten i.d. mCLOUD:
-* Bereitgestellt durch
+* Bereitgestellt durch / Datenanbieter
 * Nutzungsbestimmung/Lizenz
 * Downloads
+* Kategorien
 
 Zu Sentinel Daten:
 * Sensor

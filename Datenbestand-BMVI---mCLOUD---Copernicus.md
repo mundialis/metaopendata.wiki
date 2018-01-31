@@ -75,7 +75,7 @@ Metadaten i.d. mCLOUD:
 * Downloads
 * Kategorien
 
-Zu Sentinel Daten:
+Zu Sentinel Daten (beziehen sich auf mCLOUD auf das jew. Sensorsystem, NICHT auf einzelne Datensätze):
 * Sensor
 * Repeat rate
 * Launch date

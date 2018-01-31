@@ -21,6 +21,7 @@ Thematisch umfasst das Portfolio:
 
 Datentypen/Zugriff:
 * WMS
+* Datendownload
 
 Metadaten:
 * Beispiel Metadaten als *.XML: http://cmems-resources.cls.fr/?option=com_csw&view=details&tab=info&product_id=GLOBAL_ANALYSIS_FORECAST_PHYS_001_015&format=xml 
@@ -37,6 +38,11 @@ Auf dem Portal **mCLOUD** (https://www.mcloud.de/) befindet sich ein Überblick 
 
 Datentypen/Zugriff:
 * WMS
+* WFS
+* AtomFeed
+* Portal
+* FTP
+* Dateidownload
 
 Metadaten:
 * 

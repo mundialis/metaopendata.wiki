@@ -11,8 +11,9 @@ Befragung von Nutzern der Daten und Metadaten des BMVI und seines Geschäftsbere
 Befragung von Nutzern der Daten und Metadaten des BMVI und seines Geschäftsbereichs, insbesondere die unter mCLOUD gelisteten Daten, des Copernicus Marine Environment Monitoring Service und Copernicus Sentinel. Zu den Nutzergruppen zählen:
 
     • Behördliche Nutzergruppen (Bundesebene, Landesebene)
-    • Projektbeteiligte an mFUND Projekte (über BMVI)
+    • Projektbeteiligte an mFUND Projekte (Kontakte über BMVI)
     • Firmen?
+    • Wissenschaftliche Institutionen?
     • Weitere?
 
 **Einleitender Text für die Online Umfrage (um die Befragten zu informieren und über die Ziele der Umfrage in Kenntnis zu setzen)**:
@@ -104,10 +105,10 @@ _[Fokus könnte auf 2-3 Frageblöcken liegen (1) Angaben zu den Befragten, (2) D
             ▪ Nein
             ▪ Ja
                 1. Ggf. freies Eingabefeld mit Textfeld (Kann die Metadateneingabe verbessert werden?)
-        ii. Nutzen Sie Metadaten?
+        ii. Nutzen Sie Metadaten?_ [oder offener: wo suchen Sie die von Ihnen benötigten Daten?]_
             ▪ Nein
             ▪ Ja
-                1. Wozu nutzen Sie Metadaten?
+                1. Wozu nutzen Sie Metadaten? _ [oder: Wenn Sie Ihre Daten gefunden haben, wie beurteilen Sie deren Eignung für Ihre Arbeit?]_
                     1. Zum Auffinden von Daten über Portale wie GDI-DE oder mCLOUD
                     2. Zur Analyse der Daten
                     3. Weitere (Eigene Angaben)
@@ -117,23 +118,27 @@ _[Man könnte hier auch erfragen: Nennen Sie die 5 wichtigsten aus Ihrer Sicht, 
 
             ▪ Name des Datensatzes
             ▪ Datenqualität (Genauigkeit, räumlich, zeitlich, inhaltlich)
-            ▪ ggf. Nutzerfeedback zum Datensatz oder Querverweise aus anderen Studien
-            ▪ Informationen zur räumlichen Auflösung der Daten
+            ▪ Eine Art post-ex Kategorie: ggf. Nutzerfeedback zum Datensatz oder Querverweise aus anderen Studien, post-ex Validierungen in anderen Studien, Reanalysen, Kommentare oder Erwähnung in Feeds, Erwähnung in "Grauer Literatur", Versionierung der Produkte (noch Beta, schon mehrere Upgrades? etc.)
+            ▪ Kompatibilität des Datenformats mit Software
+            ▪ Informationen zur räumlichen Auflösung der Daten ("Pixelgröße")
             ▪ Informationen zur räumlichen Abdeckung der Daten (bspw. Geografisches Begrenzungsrechteck)
             ▪ Themenkategorie / Thematik
-            ▪ Nutzungsbestimmungen- und Beschränkungen (Lizenzen)
+            ▪ Nutzungsbestimmungen- und Zugangsbeschränkungen (Lizenzen)
+            ▪ Zugangsmöglichkeiten (Offen, Nutzerregistrierung nötig, etc.)
             ▪ Referenz-Koordinatensystem / Projektion
-            ▪ Datum der Veröffentlichung
-            ▪ Aktualisierungsrate
+            ▪ Datum der Erstveröffentlichung
+            ▪ Aktualisierungsrate (unregelmäßig, regelmäßig, Echtzeit, etc.)
             ▪ Zeitraum
+            ▪ Für Fernerkundungsdaten (Sentinels): 
             ▪ Art (amtlich, wissenschaftlicher Datensatz, „voluntary“, etc.)
             ▪ Kommentare und Nutzerbewertung
             ▪ Schlüsselwörter (keywords, tags)
             ▪ Zusammenfassende Informationen (Abstract)
-            ▪ Datenmodell: Satellit, in-situ, Modellierungsergebnis
+            ▪ Datenmodell: Satellitenbildaufnahme/Messung, in-situ Daten, Modellierungsergebnis
             ▪ Datenherkunft (Kontaktdaten)
             ▪ Zuständige Stelle (Kontaktdaten)
             ▪ Information zu verwendeten Methoden oder Algorithmen zur Erstellung der Daten
+            ▪ Abhängigkeit von anderen Daten/Services
             ▪ Weitere (eigene Angaben)
         iv. Welche Informationen über Daten fehlen Ihnen in den von Ihnen genutzten Metadaten-Quellen [ggf: und wie wichtig sind Ihnen diese auf einer Skale von xx bis yy]?
             ▪ Machen Sie eigene Angaben

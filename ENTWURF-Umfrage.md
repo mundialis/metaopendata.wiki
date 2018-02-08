@@ -112,7 +112,7 @@ _[Fokus könnte auf 2-3 Frageblöcken liegen (1) Angaben zu den Befragten, (2) D
                     1. Zum Auffinden von Daten über Portale wie GDI-DE oder mCLOUD
                     2. Zur Analyse der Daten
                     3. Weitere (Eigene Angaben)
-        iii. Welche der in den Metadaten vorhandenen Zusatzinformationen interessieren Sie? 
+        iii. Welche der in den Metadaten vorhandenen Zusatzinformationen interessieren Sie? _ [oder: Finden Sie alle Informationen die Sie benötigen, um die Eignung zu berurteilen? Welche Informationen in Bezug auf die Daten sind besonders schwer zu finden?]_
 
 _[Man könnte hier auch erfragen: Nennen Sie die 5 wichtigsten aus Ihrer Sicht, die u.g. Kategiorien könnte man als Vorschläge angeben, plus den Befragten durch offene Textfelder eigene Angaben machen lassen]_
 

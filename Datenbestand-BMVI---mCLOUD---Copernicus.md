@@ -48,7 +48,7 @@ Metadaten im CMEMS Portal:
 * References
 
 ***
-Auf dem Portal **mCLOUD** (https://www.mcloud.de/) befindet sich ein Überblick zu Daten aus dem BMVI Geschäftsbereich. 
+Auf dem Portal **mCLOUD** (https://www.mcloud.de/) befindet sich ein Überblick zu Daten (z.Zt. 652 Datensätze) aus dem BMVI Geschäftsbereich. 
 
 Thematisch umfasst das Portfolio:
 * Klima und Wetter

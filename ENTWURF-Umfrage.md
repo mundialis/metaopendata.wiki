@@ -117,6 +117,7 @@ _[Man könnte hier auch erfragen: Nennen Sie die 5 wichtigsten aus Ihrer Sicht, 
 
             ▪ Name des Datensatzes
             ▪ Datenqualität (Genauigkeit, räumlich, zeitlich, inhaltlich)
+            ▪ ggf. Nutzerfeedback zum Datensatz 
             ▪ Informationen zur räumlichen Auflösung der Daten
             ▪ Informationen zur räumlichen Abdeckung der Daten (bspw. Geografisches Begrenzungsrechteck)
             ▪ Themenkategorie / Thematik

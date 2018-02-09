@@ -23,7 +23,7 @@ Datentypen/Zugriff:
 * WMS
 * Datendownload
 
-Metadaten im CMEMS Portal:
+Metadaten im CMEMS Portal (ISO_19139):
 * Beispiel Metadaten als *.XML: http://cmems-resources.cls.fr/?option=com_csw&view=details&tab=info&product_id=GLOBAL_ANALYSIS_FORECAST_PHYS_001_015&format=xml 
 * Beispiel Dateninformationsblatt als *.pdf: http://cmems-resources.cls.fr/?option=com_csw&view=details&tab=info&product_id=GLOBAL_ANALYSIS_FORECAST_PHYS_001_015&format=docpdf  Hier sind folgende Attribute bzw. "Metadaten" hinterlegt:
 
@@ -69,11 +69,16 @@ Datentypen/Zugriff:
 * wmts
 * dateidownload
 
-Metadaten i.d. mCLOUD:
+"Metadaten" i.d. mCLOUD:
 * Bereitgestellt durch / Datenanbieter
 * Nutzungsbestimmung/Lizenz
 * Downloads
 * Kategorien
+
+Datenhaltende Stellen, auf die in mCLOUD verwiesen wird, nutzen u.a. INSPIRE, NOKIS:
+* Geoportal der BfG (https://geoportal.bafg.de/portal/Start.do)
+* marine.daten.infrastruktur.deutschland - MDI-DE (http://projekt.mdi-de.org/services/nokis.html)
+* Wasserstraßen- und Schifffahrtsverwaltung des Bundes (https://www.portaltideelbe.de/Funktionen/Liste_der_vorhandenen_Daten/index.php.html)
 
 Zu Sentinel Daten (beziehen sich auf mCLOUD auf das jew. Sensorsystem, NICHT auf einzelne Datensätze):
 * Sensor

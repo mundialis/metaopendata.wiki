@@ -79,6 +79,7 @@ Datenhaltende Stellen, auf die in mCLOUD verwiesen wird, nutzen u.a. INSPIRE, NO
 * Geoportal der BfG (https://geoportal.bafg.de/portal/Start.do)
 * marine.daten.infrastruktur.deutschland - MDI-DE (http://projekt.mdi-de.org/services/nokis.html)
 * Wasserstraßen- und Schifffahrtsverwaltung des Bundes (https://www.portaltideelbe.de/Funktionen/Liste_der_vorhandenen_Daten/index.php.html)
+* DB (https://data.deutschebahn.com/)
 
 Zu Sentinel Daten (beziehen sich auf mCLOUD auf das jew. Sensorsystem, NICHT auf einzelne Datensätze):
 * Sensor

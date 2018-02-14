@@ -1,9 +1,8 @@
-Umfrage zur Nutzung von Metadaten
+# Umfrage zur Nutzung von Metadaten
 
 Mit * markierte Felder sind Pflichtfelder.
 
-1 Einleitung
-
+**1 Einleitung**
 Sehr geehrte Teilnehmerin, Sehr geehrter Teilnehmer,
 Sopra Steria Consulting und mundialis sind Projektpartner in dem Vorhaben " MetaOpenData ". Das
 Projekt wird im Rahmen der Forschungsinitiative mFUND (Modernitätsfonds) gefördert, mit dem das
@@ -29,9 +28,9 @@ Wir danken Ihnen vielmals für Ihre Unterstützung und freuen uns auf Ihre Beitr
 
 Bei Rückfragen können Sie gerne Kontakt mit uns aufnehmen unter: xxxxxxx
 
-2 Allgemeine Fragen
 
-1Hier können Sie Angaben zu der Art Ihrer Organisation und Ihrer Arbeit bzw. Vorkenntnisse in der
+**2 Allgemeine Fragen**
+Hier können Sie Angaben zu der Art Ihrer Organisation und Ihrer Arbeit bzw. Vorkenntnisse in der
 Nutzung von Geodaten machen.
 
 * 2.1 Zu welcher Nutzerkategorie gehören Sie?
@@ -51,7 +50,8 @@ Nutzung von Geodaten machen.
 * Geoinformationen nutzen?
 _Only values between 0 and 100 are allowed_
 
-3 Fragen zur Nutzung von Geodaten und Metadaten
+
+**3 Fragen zur Nutzung von Geodaten und Metadaten**
 Hier können Sie uns mitteilen, welche Art von Daten Sie zu welchem Zweck nutzen, wo und wie sie die
 Daten im Internet suchen und welche Kriterien Sie zur Beurteilung der Eignung von Daten heranziehen.
 
@@ -102,10 +102,10 @@ Beurteilung der Eignung der Daten für Ihre Anwendung benötigen?
 3.9 Welche Informationen über Daten fehlen in den Portalen oder Metadaten, die Sie gerne hätten um die
 Eignung der Daten für Ihre eigene Anwendung beurteilen können?
 
-4 Kommentare
+**4 Kommentare**
 4.1 Hier können Sie Nachricht, Anregungen oder weitere Hinweise hinterlassen.
 
-5 Vielen Dank
+**5 Vielen Dank**
 Herzlichen Dank, dass Sie sich für die Umfrage Zeit genommen haben! Damit leisten Sie einen
 entscheidenden Beitrag zur Entwicklung neuer Verfahren für die Metadatenerstellung.
 

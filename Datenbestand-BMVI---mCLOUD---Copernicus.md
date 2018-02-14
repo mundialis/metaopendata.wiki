@@ -79,7 +79,7 @@ Datentypen/Zugriff:
 Datenhaltende Stellen, auf die in mCLOUD verwiesen wird:
 * Geoportal der BfG (https://geoportal.bafg.de/portal/Start.do)
 * GeoSeaPortal BSH (https://www.geoseaportal.de/mapapps/?lang=de   und   https://gdiwiki.bsh.de/wiki/index.php/%C3%9Cberblick_GDI-BSH)
-* marine.daten.infrastruktur.deutschland - MDI-DE (http://projekt.mdi-de.org/services/nokis.html), Metadaten in der MDI_DE (ISO 19115): https://izw.baw.de/die-kueste/0/k082105.pdf
+* marine.daten.infrastruktur.deutschland - MDI-DE (http://projekt.mdi-de.org/services/nokis.html), Metadaten in der MDI_DE: https://izw.baw.de/die-kueste/0/k082105.pdf
 * Wasserstraßen- und Schifffahrtsverwaltung des Bundes (https://www.portaltideelbe.de/Funktionen/Liste_der_vorhandenen_Daten/index.php.html)
 * DB (https://data.deutschebahn.com/)
 

@@ -1,6 +1,7 @@
+# Copernicus Marine Environment Monitoring Service
 Die Fachkoordination in DEU für den **Copernicus Marine Environment Monitoring Service** (CMEMS, http://marine.copernicus.eu/) ist beim Bundesamt für Seeschifffahrt und Hydrographie (BSH, siehe: http://www.d-copernicus.de/programm/netzwerk/nationale-fachkoordinatoren/), und damit im Geschäftsbereich des BMVI.
 
-Folgende Daten bietet der CMEMS: [CMEMS Online-Katalog](http://marine.copernicus.eu/wp-content/uploads/catalogue-cmems.pdf)
+Vollständige Liste mit Datensätzen: [CMEMS Online-Katalog](http://marine.copernicus.eu/wp-content/uploads/catalogue-cmems.pdf)
 
 Thematisch umfasst das Portfolio:
 * Strömungsgeschwindigkeit
@@ -48,7 +49,7 @@ Metadaten im CMEMS Portal (ISO_19139):
 * References
 
 ***
-Auf dem Portal **mCLOUD** (https://www.mcloud.de/) befindet sich ein Überblick zu Daten (z.Zt. 652 Datensätze) aus dem BMVI Geschäftsbereich. 
+Auf dem Portal **mCLOUD** (https://www.mcloud.de/) befindet sich ein Überblick zu Daten (z.Zt. 652 Datensätze bzw. Verweise auf Datenbanken, bspw. Sentinel Hub oder GeoSeaPortal des BSH) aus dem BMVI Geschäftsbereich. 
 
 Thematisch umfasst das Portfolio:
 * Klima und Wetter

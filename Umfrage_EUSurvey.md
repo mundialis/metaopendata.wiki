@@ -46,8 +46,7 @@ Nutzung von Geodaten machen.
 * Umfangreich
 * Sehr umfangreich
 
-2.3 Schätzen Sie, in wie vielen Projekten (in %) Sie Dienste (Methoden, Werkzeuge, Daten) mit
-* Geoinformationen nutzen?
+2.3 Schätzen Sie, in wie vielen Projekten (in %) Sie Dienste (Methoden, Werkzeuge, Daten) mit Geoinformationen nutzen?
 _Only values between 0 and 100 are allowed_
 
 

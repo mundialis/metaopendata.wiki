@@ -33,20 +33,20 @@ Bei Rückfragen können Sie gerne Kontakt mit uns aufnehmen unter: xxxxxxx
 Hier können Sie Angaben zu der Art Ihrer Organisation und Ihrer Arbeit bzw. Vorkenntnisse in der
 Nutzung von Geodaten machen.
 
-* 2.1 Zu welcher Nutzerkategorie gehören Sie?
+2.1 Zu welcher Nutzerkategorie gehören Sie?
 * Behörde (Bundesbehörde, Landesbehörde, Ministerium, etc.)
 * Freie Wirtschaft (Firmen, Consultingunternehmen, StartUps, etc.)
 * Wissenschaftliche Einrichtung (Universität, Forschungszentrum, etc.)
 * Nichtregierungsorganisation (NGO)
 * Andere
 
-* 2.2 Wie schätzen Sie Ihre eigen Erfahrung hinsichtlich der Nutzung von Geodaten ein?
+2.2 Wie schätzen Sie Ihre eigen Erfahrung hinsichtlich der Nutzung von Geodaten ein?
 * Keine (Ich nutze keine Geodaten)
 * Gering
 * Umfangreich
 * Sehr umfangreich
 
-* 2.3 Schätzen Sie, in wie vielen Projekten (in %) Sie Dienste (Methoden, Werkzeuge, Daten) mit
+2.3 Schätzen Sie, in wie vielen Projekten (in %) Sie Dienste (Methoden, Werkzeuge, Daten) mit
 * Geoinformationen nutzen?
 _Only values between 0 and 100 are allowed_
 
@@ -55,7 +55,7 @@ _Only values between 0 and 100 are allowed_
 Hier können Sie uns mitteilen, welche Art von Daten Sie zu welchem Zweck nutzen, wo und wie sie die
 Daten im Internet suchen und welche Kriterien Sie zur Beurteilung der Eignung von Daten heranziehen.
 
-* 3.1 Über welche Portale suchen Sie nach Geodaten?
+3.1 Über welche Portale suchen Sie nach Geodaten?
 * mCloud (www.mcloud.de)
 * Geoportal (http://www.geoportal.de)
 * Copernicus Marine environment monitoring service (http://marine.copernicus.eu/)
@@ -74,7 +74,7 @@ Nutze ich nicht, 1,2,3,4,5
 * CODE-DE (https://code-de.org/)
 * Weitere
 
-* 3.4 Welche Datenformate nutzen Sie?
+3.4 Welche Datenformate nutzen Sie?
 * ESRI Shapefile
 * Rasterdaten (bspw. Geotiff)
 * WMS

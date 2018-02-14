@@ -76,7 +76,7 @@ Datentypen/Zugriff:
 * Downloads
 * Kategorien
 
-Datenhaltende Stellen, auf die in mCLOUD verwiesen wird, nutzen u.a. INSPIRE, NOKIS:
+Datenhaltende Stellen, auf die in mCLOUD verwiesen wird:
 * Geoportal der BfG (https://geoportal.bafg.de/portal/Start.do)
 * GeoSeaPortal BSH (https://www.geoseaportal.de/mapapps/?lang=de   und   https://gdiwiki.bsh.de/wiki/index.php/%C3%9Cberblick_GDI-BSH)
 * marine.daten.infrastruktur.deutschland - MDI-DE (http://projekt.mdi-de.org/services/nokis.html)

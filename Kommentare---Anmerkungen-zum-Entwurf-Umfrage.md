@@ -1,0 +1,2 @@
+Ich finde die Umfrage insgesamt gut gemacht. Was ich schade finde, ist, dass der Fokus allein auf Geodaten liegt, auch wenn anfangs die Art der Daten abgefragt wird. In der mCloud stecken ja durchaus auch andere Daten bzw. im 'benachbarten' MDM in erster Linie Verkehrs- bzw. Mobilitätsdaten.
+Ulrike

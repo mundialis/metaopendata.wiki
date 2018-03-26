@@ -17,3 +17,31 @@
 ## Vortrag Daystream (Big Data)
 * Gewässerständedaten werden wohl recht oft aktualisiert, andere nur einmal pro Jahr oder es gibt gar keine Angaben dazu
 * Kommentar von Stefan Gramman (BSH): Problem bei Metadatentemplates wäre, dass wenn nur ein wenig zu ungenau spezifiziert, jeder etwas anderes einträge und damit auch keine Maschinenlesbarkeit gewährleistet sei)
+
+## Vortrag Dr. Till Riedel (KIT)
+* DWD hat eine tolle (englische) Metadatentabelle - die ist aber nicht in der mCloud
+* Namen gaukeln oft mehr Inhalt vor als tatsächlich vorhanden (z.B. Niederschlagsmenge in urbanen Räumen -> nur Berlin, Alex)
+* bessere Filterfunktionen wären hilfreich, da zu viele 'unpassende' Daten in der Suche auftauchen
+
+## Ergebnisse Arbeitsgruppen zu Hemmnissen mCloud
+### Gruppe Seeschifffahrt
+* hat schon Plattformen für Datensharing, Nutzen ist nicht so offensichtlich, oft sind auch schon eigene Daten verfügbar
+* Wunsch: 
+** Mapping von verschiedenen Metadaten-Arten
+** Steuerung / Standardisierung der Metadaten durch die mCloud
+** 'schlechter' Name, da Verständnis nicht umfassend vorhanden
+
+## Gruppe Straße / Verkehr
+* Ortsbezug / Abdeckung sollte besser beschrieben sein
+* Kartenviewer wäre schön
+* Live-Daten? - mehr Leitfäden / Anleitungen - welche Grunddaten sind zum Verständnis nötig?
+
+## ÖPNV / Bahn
+* Suchergebnisse sind nicht exakt reproduzierbar
+* Rubrik 'ähnliche Daten' in einer Art Kontextmenü wäre hilfreich
+* Auswirkungen verschiedener Nutzungsbedingungen wäre nützlich
+* unbekannte Update-Zyklen / Aktualität der Daten
+* geographische Zuordnung verbesserbar, z.B. Kategorien Stadt, Land, Bund
+
+## Wunschthemen fürs nächste Treffen
+Leitlinien für Metadaten (bestehende / qualitätsorientiert)

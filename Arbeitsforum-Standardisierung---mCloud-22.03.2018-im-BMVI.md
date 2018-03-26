@@ -27,9 +27,9 @@
 ### Gruppe Seeschifffahrt
 * hat schon Plattformen für Datensharing, Nutzen ist nicht so offensichtlich, oft sind auch schon eigene Daten verfügbar
 * Wunsch: 
-** Mapping von verschiedenen Metadaten-Arten
-** Steuerung / Standardisierung der Metadaten durch die mCloud
-** 'schlechter' Name, da Verständnis nicht umfassend vorhanden
+- Mapping von verschiedenen Metadaten-Arten
+- Steuerung / Standardisierung der Metadaten durch die mCloud
+- 'schlechter' Name, da Verständnis nicht umfassend vorhanden
 
 ## Gruppe Straße / Verkehr
 * Ortsbezug / Abdeckung sollte besser beschrieben sein

@@ -26,7 +26,7 @@
 ## Ergebnisse Arbeitsgruppen zu Hemmnissen mCloud
 ### Gruppe Seeschifffahrt
 * hat schon Plattformen für Datensharing, Nutzen ist nicht so offensichtlich, oft sind auch schon eigene Daten verfügbar
-* Wunsch: 
+* Wünsche: 
 - Mapping von verschiedenen Metadaten-Arten
 - Steuerung / Standardisierung der Metadaten durch die mCloud
 - 'schlechter' Name, da Verständnis nicht umfassend vorhanden

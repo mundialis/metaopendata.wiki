@@ -46,14 +46,19 @@ Mobilitätsdaten oder Satellitenbilder) Sie bei Ihrer Arbeit nutzen.
 
 3.1 Welche Datenformate nutzen Sie bei Ihrer Arbeit oder in Ihren Projekten (z.B. XLS, CSV, ESRI Shapefile, oder XML)?
 
-3.2 In welchen Bereichen arbeiten Sie mit Daten?
+3.2 In welchen Themenfeldern arbeiten Sie mit diesen Daten?
 
 * Verkehr
 * Wasser
+* Landwirtschaft
+* Forst
 * Softwareentwicklung
-?
+* Weitere
 
-3.3 Schätzen Sie, in wie vielen Projekten (in %) Sie diese Daten im Allgemeinen nutzen.
+3.3. ......
+
+
+3.4 Schätzen Sie, in wie vielen Projekten (in %) Sie diese Daten im Allgemeinen nutzen.
 Only values between 0 and 100 are allowed
 
 

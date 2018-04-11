@@ -7,6 +7,7 @@ Sopra Steria Consulting und mundialis sind Projektpartner in dem Vorhaben " Meta
 Projekt wird im Rahmen der Forschungsinitiative mFUND (Modernitätsfonds) gefördert, mit dem das
 Bundesministerium für Verkehr und digitale Infrastruktur (BMVI) seit 2016 Forschungs- und
 Entwicklungsprojekte rund um digitale datenbasierte Anwendungen für die Mobilität 4.0. fördert.
+
 Metadaten sind Informationen, die die Merkmale der eigentlichen Datensätze -
 bspw. Geofachdaten, Verkehrs- bzw. Mobilitätsdaten oder Satellitenbilder - beschreiben. Mit Metadaten
 erfahren Nutzerinnen und Nutzer mehr über die eigentlichen Daten und sie ermöglichen das einfachere

@@ -46,32 +46,25 @@ Nutzung von Geodaten machen.
 
 **3 Fragen zur Nutzung von Daten**
 
-Hier können Sie uns mitteilen, ob und welche Daten (bspw. Geofachdaten, Verkehrs- bzw.
+Hier können Sie uns mitteilen, welche Daten (bspw. Geofachdaten, Verkehrs- bzw.
 Mobilitätsdaten, Satellitenbilder) Sie bei Ihrer Arbeit nutzen.
 
-3.3 Welche Datenformate nutzen Sie bei Ihrer Arbeit oder in Ihren Projekten?
-* ESRI Shapefile
-* Rasterdaten (bspw. Geotiff)
-* WMS
-* GJSON
-* Weitere
+3.1 Welche Datenformate nutzen Sie bei Ihrer Arbeit oder in Ihren Projekten (z.B. XLS, CSV, ESRI Shapefile, oder XML)?
 
-3.1 Wie schätzen Sie Ihre eigen Erfahrung hinsichtlich der Analyse von Geodaten ein?
-* Wenig
-* Fortgeschritten
-* Profi
+3.2 In welchen Bereichen sind Sie tätig wenn Sie mit Daten arbeiten?
 
-3.2 Schätzen Sie, in wie vielen Projekten (in %) Sie Geodaten nutzen.
+* Gering
+* Gering
+* Gering
+
+3.3 Schätzen Sie, in wie vielen Projekten (in %) Sie Daten im Allgemeinen nutzen.
 Only values between 0 and 100 are allowed
 
-
-
-3.4 [falls Antwort = "Weitere" bei 3.3] Ergänzen Sie weitere von Ihnen genutzte Datenformate.
 
 **4 Fragen zur Nutzung und Anforderungen an Metadaten**
 
 Hier können Sie uns mitteilen, ob und wie Sie Metadaten nutzen (bspw. zum Auffinden oder Beurteilen
-der Geodaten), ob Sie selbst Metadaten erstellen (bspw. als datenhaltende Stelle) oder welche Kriterien
+der Daten), ob Sie selbst Metadaten erstellen (bspw. als datenhaltende Stelle) oder welche Kriterien
 Sie zur Beurteilung der Eignung von Daten heranziehen - und ggf. welche Informationen über
 Geodaten Ihnen bislang fehlen.
 
@@ -84,24 +77,24 @@ Geodaten Ihnen bislang fehlen.
 * Ja
 * Nein
 
-4.3 [falls Antwort = "Ja" bei 4.2] Erstellen Sie Metadaten für Dritte (bspw. als datenhaltende Stelle/Behörde) oder intern für Ihre eigene
-Organisation?
+4.3 [falls Antwort = "Ja" bei 4.2] Erstellen Sie Metadaten für Dritte (bspw. als datenhaltende Stelle/Behörde) oder intern für Ihre eigene Organisation?
 * Für Dritte
 * Intern
 * Beides
 
-4.4 [falls Antwort = "Ja" bei 4.2] Welche Metadaten-Standards (bspw. INSPIRE) verwenden Sie?
+4.4 [falls Antwort = "Ja" bei 4.2] Welche Metadaten-Standards (bspw. INSPIRE oder CKAN) verwenden Sie?
 
-4.5 Über welche Portale bzw. Webseiten suchen Sie nach Daten (bspw. mCLOUD, Geoportal, CODE-DE,
+4.5 Über welche Portale bzw. Webseiten suchen Sie nach Daten (bspw. mCLOUD, Geoportal, CODE-DE oder GovData
 etc.)?
 
 4.6 Metadaten stellen i.d.R. vielfältige Informationen über die eigentlichen Datensätze bereit. Welche
 Informationen über Daten interessieren Sie am meisten?
 * Thematische Kategorie (bspw. "Verkehr", "Infrastruktur")
+* Verknüpfung zu anderen Daten
+* Datenformat (Kompatibilität)
+* Nutzungsrechte
 * Räumliche Ausdehnung (abgedeckte Fläche)
 * Räumliche Auflösung (Pixelgröße)
-* Verknüpfung zu anderen Daten
-* Nutzungsrechte
 * Zeitraum der Aufzeichnung
 * Weitere
 
@@ -114,8 +107,7 @@ Beurteilung der Eignung der Daten für Ihre Arbeit benötigen?
 * Selten
 * Nie
 
-4.9 Welche Informationen über Daten fehlen in den Portalen oder Metadaten, die Sie gerne hätten, um die
-Eignung der Daten für Ihre eigene Anwendung beurteilen zu können?
+4.9 [Falls Antwort = "Meistens", "Selten", "Nie" bei 4.8] Welche Informationen über Daten fehlen in den Portalen oder Metadaten, die Sie gerne hätten, um die Eignung der Daten für Ihre eigene Anwendung beurteilen zu können?
 
 **5 Kommentare**
 

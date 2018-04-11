@@ -44,18 +44,10 @@ Nutzung von Geodaten machen.
 
 2.2 [falls Antwort = "Andere" bei 2.1.] Machen Sie Angaben zu Ihrer Organisation
 
-**3 Fragen zur Nutzung von Geodaten**
+**3 Fragen zur Nutzung von Daten**
 
 Hier können Sie uns mitteilen, ob und welche Daten (bspw. Geofachdaten, Verkehrs- bzw.
 Mobilitätsdaten, Satellitenbilder) Sie bei Ihrer Arbeit nutzen.
-
-3.1 Wie schätzen Sie Ihre eigen Erfahrung hinsichtlich der Nutzung von Geodaten ein?
-* Wenig
-* Fortgeschritten
-* Profi
-
-3.2 Schätzen Sie, in wie vielen Projekten (in %) Sie Geodaten nutzen.
-Only values between 0 and 100 are allowed
 
 3.3 Welche Datenformate nutzen Sie bei Ihrer Arbeit oder in Ihren Projekten?
 * ESRI Shapefile
@@ -63,6 +55,16 @@ Only values between 0 and 100 are allowed
 * WMS
 * GJSON
 * Weitere
+
+3.1 Wie schätzen Sie Ihre eigen Erfahrung hinsichtlich der Analyse von Geodaten ein?
+* Wenig
+* Fortgeschritten
+* Profi
+
+3.2 Schätzen Sie, in wie vielen Projekten (in %) Sie Geodaten nutzen.
+Only values between 0 and 100 are allowed
+
+
 
 3.4 [falls Antwort = "Weitere" bei 3.3] Ergänzen Sie weitere von Ihnen genutzte Datenformate.
 

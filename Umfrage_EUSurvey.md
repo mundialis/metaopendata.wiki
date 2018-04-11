@@ -3,18 +3,13 @@
 **Hintergrund**
 
 Sehr geehrte Teilnehmerin, Sehr geehrter Teilnehmer,
+
 Sopra Steria Consulting und mundialis sind Projektpartner in dem Vorhaben " MetaOpenData ". Das
 Projekt wird im Rahmen der Forschungsinitiative mFUND (Modernitätsfonds) gefördert, mit dem das
 Bundesministerium für Verkehr und digitale Infrastruktur (BMVI) seit 2016 Forschungs- und
 Entwicklungsprojekte rund um digitale datenbasierte Anwendungen für die Mobilität 4.0. fördert.
 
-Metadaten sind Informationen, die die Merkmale der eigentlichen Datensätze -
-bspw. Fachdaten, Verkehrs- bzw. Mobilitätsdaten oder Satellitenbilder - beschreiben. Mit Metadaten
-erfahren Nutzerinnen und Nutzer mehr über die eigentlichen Daten und sie ermöglichen das einfachere
-Auffinden der Daten im Internet. Jedoch bieten die oft sehr technischen Metadaten nicht immer die
-Informationen, die aus Nutzersicht für den jeweiligen Anwendungsfall relevant oder interessant sind. Dies
-kann letztlich (i) das Auffinden oder (ii) die Beurteilung der Eignung der eigentlichen Daten für die eigene
-Anwendung erschweren.
+Metadaten sind Informationen, die die Merkmale der eigentlichen Datensätze - bspw. Fachdaten, Verkehrs- bzw. Mobilitätsdaten oder Satellitenbilder - beschreiben. Mit Metadaten erfahren Nutzerinnen und Nutzer mehr über die eigentlichen Daten und sie ermöglichen das einfachere Auffinden der Daten im Internet. Jedoch bieten die oft sehr technischen Metadaten nicht immer die Informationen, die aus Nutzersicht für den jeweiligen Anwendungsfall relevant oder interessant sind. Dies kann letztlich (i) das Auffinden oder (ii) die Beurteilung der Eignung der eigentlichen Daten für die eigene Anwendung erschweren.
 
 Die Ergebnisse des Projektes MetaOpenData sollen dazu dienen, vollständigere Metadaten zu
 generieren, um ein besseres Auffinden und Beurteilen der Eignung von Daten zu ermöglichen - und zwar
@@ -55,10 +50,10 @@ Mobilitätsdaten oder Satellitenbilder) Sie bei Ihrer Arbeit nutzen.
 
 * Verkehr
 * Wasser
-* Sodtwareentwicklung
+* Softwareentwicklung
 ?
 
-3.3 Schätzen Sie, in wie vielen Projekten (in %) Sie Daten im Allgemeinen nutzen.
+3.3 Schätzen Sie, in wie vielen Projekten (in %) Sie diese Daten im Allgemeinen nutzen.
 Only values between 0 and 100 are allowed
 
 
@@ -83,16 +78,15 @@ Geodaten Ihnen bislang fehlen.
 * Intern
 * Beides
 
-4.4 [falls Antwort = "Ja" bei 4.2] Welche Metadaten-Standards (bspw. INSPIRE oder CKAN) verwenden Sie?
+4.4 [falls Antwort = "Ja" bei 4.2] Welche Metadaten-Standards (bspw. INSPIRE) verwenden Sie?
 
-4.5 Über welche Portale bzw. Webseiten suchen Sie nach Daten (bspw. mCLOUD, Geoportal, CODE-DE oder GovData
-etc.)?
+4.5 Über welche Portale bzw. Webseiten suchen Sie nach Daten (bspw. mCLOUD, CKAN, Geoportal, CODE-DE oder GovData, etc.)?
 
 4.6 Metadaten stellen i.d.R. vielfältige Informationen über die eigentlichen Datensätze bereit. Welche
 Informationen über Daten interessieren Sie am meisten?
 * Thematische Kategorie (bspw. "Verkehr", "Infrastruktur")
-* Verknüpfung zu anderen Daten
-* Datenformat (Kompatibilität)
+* Verknüpfung mit anderen Daten
+* Datenformat
 * Nutzungsrechte
 * Räumliche Ausdehnung (abgedeckte Fläche)
 * Räumliche Auflösung (Pixelgröße)

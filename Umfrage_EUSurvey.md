@@ -9,7 +9,7 @@ Bundesministerium für Verkehr und digitale Infrastruktur (BMVI) seit 2016 Forsc
 Entwicklungsprojekte rund um digitale datenbasierte Anwendungen für die Mobilität 4.0. fördert.
 
 Metadaten sind Informationen, die die Merkmale der eigentlichen Datensätze -
-bspw. Geofachdaten, Verkehrs- bzw. Mobilitätsdaten oder Satellitenbilder - beschreiben. Mit Metadaten
+bspw. Fachdaten, Verkehrs- bzw. Mobilitätsdaten oder Satellitenbilder - beschreiben. Mit Metadaten
 erfahren Nutzerinnen und Nutzer mehr über die eigentlichen Daten und sie ermöglichen das einfachere
 Auffinden der Daten im Internet. Jedoch bieten die oft sehr technischen Metadaten nicht immer die
 Informationen, die aus Nutzersicht für den jeweiligen Anwendungsfall relevant oder interessant sind. Dies
@@ -46,7 +46,7 @@ Nutzung von Geodaten machen.
 
 **3 Fragen zur Nutzung von Geodaten**
 
-Hier können Sie uns mitteilen, ob und welche Geodaten (bspw. Geofachdaten, Verkehrs- bzw.
+Hier können Sie uns mitteilen, ob und welche Daten (bspw. Geofachdaten, Verkehrs- bzw.
 Mobilitätsdaten, Satellitenbilder) Sie bei Ihrer Arbeit nutzen.
 
 3.1 Wie schätzen Sie Ihre eigen Erfahrung hinsichtlich der Nutzung von Geodaten ein?
@@ -69,8 +69,8 @@ Only values between 0 and 100 are allowed
 **4 Fragen zur Nutzung und Anforderungen an Metadaten**
 
 Hier können Sie uns mitteilen, ob und wie Sie Metadaten nutzen (bspw. zum Auffinden oder Beurteilen
-der Geodaten), ob Sie selbst Metadaten erstellen (bspw. als Daten haltende Stelle) oder welche Kriterien
-Sie zur Beurteilung der Eignung von Geodaten heranziehen - und ggf. welche Informationen über
+der Geodaten), ob Sie selbst Metadaten erstellen (bspw. als datenhaltende Stelle) oder welche Kriterien
+Sie zur Beurteilung der Eignung von Daten heranziehen - und ggf. welche Informationen über
 Geodaten Ihnen bislang fehlen.
 
 4.1 Wie schätzen Sie Ihr eigenes Wissen über das Thema Metadaten ein?
@@ -78,11 +78,11 @@ Geodaten Ihnen bislang fehlen.
 * Umfangreich
 * Sehr umfangreich
 
-4.2 Erstellen und /oder pflegen Sie selbst Metadaten zu Geodaten?
+4.2 Erstellen und /oder pflegen Sie selbst Metadaten zu Daten?
 * Ja
 * Nein
 
-4.3 [falls Antwort = "Ja" bei 4.2] Erstellen Sie Metadaten für Dritte (bspw. als Daten haltende Stelle/Behörde) oder intern für Ihre eigene
+4.3 [falls Antwort = "Ja" bei 4.2] Erstellen Sie Metadaten für Dritte (bspw. als datenhaltende Stelle/Behörde) oder intern für Ihre eigene
 Organisation?
 * Für Dritte
 * Intern
@@ -90,29 +90,30 @@ Organisation?
 
 4.4 [falls Antwort = "Ja" bei 4.2] Welche Metadaten-Standards (bspw. INSPIRE) verwenden Sie?
 
-4.5 Über welche Portale bzw. Webseiten suchen Sie nach Geodaten (bspw. mCLOUD, Geoportal, CODE-DE,
+4.5 Über welche Portale bzw. Webseiten suchen Sie nach Daten (bspw. mCLOUD, Geoportal, CODE-DE,
 etc.)?
 
-4.6 Metadaten stellen i.d.R. vielfältige Informationen über die eigentlichen Geodatensätze bereit. Welche
-Informationen über Geodaten interessieren Sie am meisten?
+4.6 Metadaten stellen i.d.R. vielfältige Informationen über die eigentlichen Datensätze bereit. Welche
+Informationen über Daten interessieren Sie am meisten?
+* Thematische Kategorie (bspw. "Verkehr", "Infrastruktur")
 * Räumliche Ausdehnung (abgedeckte Fläche)
 * Räumliche Auflösung (Pixelgröße)
-* Thematische Kategorie (bspw. "Verkehr", "Infrastruktur")
+* Verknüpfung zu anderen Daten
 * Nutzungsrechte
 * Zeitraum der Aufzeichnung
 * Weitere
 
-4.7 [falls Antwort = "Weitere" bei 4.6.] Ergänzen Sie weitere vorhandene Informationen über Geodaten, die Sie interessieren.
+4.7 [falls Antwort = "Weitere" bei 4.6.] Ergänzen Sie weitere vorhandene Informationen über Daten, die Sie interessieren.
 
 4.8 Finden Sie in den Metadaten oder Portalen alle Informationen, die Sie interessieren oder die Sie zur
-Beurteilung der Eignung der Geodaten für Ihre Anwendung benötigen?
+Beurteilung der Eignung der Daten für Ihre Arbeit benötigen?
 * Ja
 * Meistens
 * Selten
 * Nie
 
-4.9 Welche Informationen über Geodaten fehlen in den Portalen oder Metadaten, die Sie gerne hätten, um die
-Eignung der Geoaten für Ihre eigene Anwendung beurteilen zu können?
+4.9 Welche Informationen über Daten fehlen in den Portalen oder Metadaten, die Sie gerne hätten, um die
+Eignung der Daten für Ihre eigene Anwendung beurteilen zu können?
 
 **5 Kommentare**
 
@@ -121,6 +122,7 @@ Eignung der Geoaten für Ihre eigene Anwendung beurteilen zu können?
 **6 Vielen Dank**
 Herzlichen Dank, dass Sie sich für die Umfrage Zeit genommen haben! Damit leisten Sie einen
 entscheidenden Beitrag zur Entwicklung neuer Verfahren für die Metadatenerstellung.
+
 Sie erhalten in Kürze den von Ihnen ausgefüllten Umfragebogen als PDF für Ihre Unterlagen.
 
 

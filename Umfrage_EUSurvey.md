@@ -46,16 +46,17 @@ Nutzung von Geodaten machen.
 
 **3 Fragen zur Nutzung von Daten**
 
-Hier können Sie uns mitteilen, welche Daten (bspw. Geofachdaten, Verkehrs- bzw.
-Mobilitätsdaten, Satellitenbilder) Sie bei Ihrer Arbeit nutzen.
+Hier können Sie uns mitteilen, welche Daten (bspw. Geofachdaten, Statistikdaten, Verkehrs- bzw.
+Mobilitätsdaten oder Satellitenbilder) Sie bei Ihrer Arbeit nutzen.
 
 3.1 Welche Datenformate nutzen Sie bei Ihrer Arbeit oder in Ihren Projekten (z.B. XLS, CSV, ESRI Shapefile, oder XML)?
 
-3.2 In welchen Bereichen sind Sie tätig wenn Sie mit Daten arbeiten?
+3.2 In welchen Bereichen arbeiten Sie mit Daten?
 
-* Gering
-* Gering
-* Gering
+* Verkehr
+* Wasser
+* Sodtwareentwicklung
+?
 
 3.3 Schätzen Sie, in wie vielen Projekten (in %) Sie Daten im Allgemeinen nutzen.
 Only values between 0 and 100 are allowed

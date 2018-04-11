@@ -41,7 +41,7 @@ Nutzung von Geodaten machen.
 * Privatnutzer
 * Andere
 
-2.2 Machen Sie Angaben zu Ihrer Organisation
+2.2 [falls Antwort = "Andere" bei 2.1.] Machen Sie Angaben zu Ihrer Organisation
 
 **3 Fragen zur Nutzung von Geodaten**
 
@@ -63,7 +63,7 @@ Only values between 0 and 100 are allowed
 * GJSON
 * Weitere
 
-3.4 Ergänzen Sie weitere von Ihnen genutzte Datenformate.
+3.4 [falls Antwort = "Weitere" bei 3.3] Ergänzen Sie weitere von Ihnen genutzte Datenformate.
 
 **4 Fragen zur Nutzung und Anforderungen an Metadaten**
 
@@ -81,13 +81,13 @@ Geodaten Ihnen bislang fehlen.
 * Ja
 * Nein
 
-4.3 Erstellen Sie Metadaten für Dritte (bspw. als Daten haltende Stelle/Behörde) oder intern für Ihre eigene
+4.3 [falls Antwort = "Ja" bei 4.2] Erstellen Sie Metadaten für Dritte (bspw. als Daten haltende Stelle/Behörde) oder intern für Ihre eigene
 Organisation?
 * Für Dritte
 * Intern
 * Beides
 
-4.4 Welche Metadaten-Standards (bspw. INSPIRE) verwenden Sie?
+4.4 [falls Antwort = "Ja" bei 4.2] Welche Metadaten-Standards (bspw. INSPIRE) verwenden Sie?
 
 4.5 Über welche Portale bzw. Webseiten suchen Sie nach Geodaten (bspw. mCLOUD, Geoportal, CODE-DE,
 etc.)?
@@ -101,7 +101,7 @@ Informationen über Geodaten interessieren Sie am meisten?
 * Zeitraum der Aufzeichnung
 * Weitere
 
-4.7 Ergänzen Sie weitere vorhandene Informationen über Geodaten, die Sie interessieren.
+4.7 [falls Antwort = "Weitere" bei 4.6.] Ergänzen Sie weitere vorhandene Informationen über Geodaten, die Sie interessieren.
 
 4.8 Finden Sie in den Metadaten oder Portalen alle Informationen, die Sie interessieren oder die Sie zur
 Beurteilung der Eignung der Geodaten für Ihre Anwendung benötigen?

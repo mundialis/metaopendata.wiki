@@ -26,15 +26,15 @@ Topics:
   - MS II "Machbarkeit der möglichen Ansätze zur Metadatenautomatisierung"
     - [Übersicht über die gängigen Metadaten-Profile](../issues/12) (neue Fragestellung: Welche Metadatenprofile/Felder betrachten wir überhaupt?)
       - Prüfung ISO 19139-Profile mund
-      - daraus Ableitung minimaler "Standard" der im Rahmen der Studie betrachtet wird  
-    - Betrachtung der  möglichen Lösungsansatz
+      - daraus Ableitung [minimaler "Standard"](../issues/13) der im Rahmen der Studie betrachtet wird  
+    - [Betrachtung der möglichen Lösungsansätze](../issues/15)
       - reine Betrachtung der zu beschreibenden Daten
       - Unterstützung durch DL
         - Identifizierung von wenigen MD-Felder(n), deren Nutzung in diversen Profilen relevant ist
         - "Anzapfen" anderer MD-Knoten 
       - Hybridlösung aus beiden Ansätzen
-    - Festlegung Ansatz/Architektur/Tools
-      - Entwicklungskonzept
+    - [Festlegung Ansatz](../issues/17)/[Architektur(../issues/19)/Tools
+    - [Entwicklungskonzept](../issues/18)
   - MS III "Deep Learning"
     - Beschränkung der Betrachtung auf wenige MD-Felder
     - Festlegung Framework

@@ -10,7 +10,7 @@ Topics:
 - Marketing
   - Umgang mit Fragebogen
     - TODO TA: FL - 1.2.1. Erstellung Fragebogen soweit umgesetzt?  
-    - personalisierte Einladung erforderlich / Selbstregistrierung - [TODO FL fragen](../../issues/4)
+    - personalisierte Einladung erforderlich / Selbstregistrierung - [TODO FL fragen](../issues/4)
     - Verteiler
       - an mFUND Begleitforschung (über WIK, nach Supportletter fragen - TODO PL, TA und SG: Kontakt erfragen)
       - Kundenkontakte aller (SopSt, mund, terr)

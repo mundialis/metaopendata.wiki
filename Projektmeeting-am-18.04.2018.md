@@ -1,21 +1,50 @@
 Treffen am 18.04.2018, 14h30-17h
 
 Teilnehmer:
-TA, CE, SG, 
+TA, CE, SG, PL, UL
 
 Protokoll:
 TA
 
 Topics:
-- Vorstellung Aktivitäten der einzelnen Akteure
-  - Prüfung ISO 19139-Profile mund
-- Umgang mit Fragebogen
-  - Verteiler?
-- Planung weitere Bearbeitung MS II, III & IV, Ergebnis Zeitplan, soll an TÜV
-  - neue Fragestellung: Welche Metadatenprofile/Felder betrachten wir überhaupt?
-  - MS II "Machbarkeit der möglichen Ansätze zur Metadatenautomatisierung"
-  - MS III "Deep Learning"
-  - MS IV "Entwicklung eines Proof of Concept"
-  - MS V "Evaluation der Ergebnisse & Herausstellung des Verwertungspotentials"
-- Sonstiges
+- Marketing
+  - Umgang mit Fragebogen
+    - TODO TA: FL - 1.2.1. Erstellung Fragebogen soweit umgesetzt?  
+    - personalisierte Einladung erforderlich / Selbstregistrierung - TODO TA: FL fragen
+    - Verteiler
+      - an mFUND Begleitforschung (über WIK, nach Supportletter fragen - TODO PL, TA und SG: Kontakt erfragen)
+      - Kundenkontakte aller (SopSt, mund, terr)
+        - Behörden, größere Organisationen, Universitäten (?)
+        - Liste kontaktierter Leute austauschen
+      - OpenData & GovData Portale
+        - Liste austauschen  
   - Wie gehen wir mit den OpenData Kontakten um?
+    - s.o.
+    - Übersichtsliste TODO TA: 1st Draft
+      - ggf. direkter Besuch vor Ort
+- Planung weitere Bearbeitung MS II, III & IV, Ergebnis Zeitplan, soll an TÜV
+  - MS II "Machbarkeit der möglichen Ansätze zur Metadatenautomatisierung" (neue Fragestellung: Welche Metadatenprofile/Felder betrachten wir überhaupt?)
+    - Übersicht über die gängigen Metadaten-Profile
+      - Prüfung ISO 19139-Profile mund
+      - daraus Ableitung minimaler "Standard" der im Rahmen der Studie betrachtet wird  
+    - Betrachtung der  möglichen Lösungsansatz
+      - reine Betrachtung der zu beschreibenden Daten
+      - Unterstützung durch DL
+        - Identifizierung von wenigen MD-Felder(n), deren Nutzung in diversen Profilen relevant ist
+        - "Anzapfen" anderer MD-Knoten 
+      - Hybridlösung aus beiden Ansätzen
+    - Festlegung Ansatz/Architektur/Tools
+      - Entwicklungskonzept
+  - MS III "Deep Learning"
+    - Beschränkung der Betrachtung auf wenige MD-Felder
+    - Festlegung Framework
+    - Training einer Algorithmik über Harvesting von anderen MD-Knoten
+  - MS IV "Entwicklung eines Proof of Concept"
+    - "Harvester" der MD aus mehreren Quellen liest (TODO TA: Verbindung zu Actinia-GDI - GNOS Reader herstellen)
+    - "Data-Interpreter" der klassisch MD aus reiner Betrachtung der Daten erfasst
+    - "DL-Interpreter" der MD aus Betrachtung aus dem Input des Harvesters mit DL erfasst
+    - "Writer" der MD per CSW-T rausschreibt  (TODO TA: Verbindung zu Actinia-GDI - GNOS Writer herstellen)
+  - MS V "Evaluation der Ergebnisse & Herausstellung des Verwertungspotentials"
+    - Bericht per MS schreiben (Zusammenschau der einzelnen MS)
+    - Auswertung Rücklauf der Fragebögen
+    - Verwertungspotential 

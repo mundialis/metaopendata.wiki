@@ -24,7 +24,7 @@ Topics:
       - ggf. direkter Besuch vor Ort
 - Planung weitere Bearbeitung MS II, III & IV, Ergebnis Zeitplan, soll an TÜV
   - MS II "Machbarkeit der möglichen Ansätze zur Metadatenautomatisierung" (neue Fragestellung: Welche Metadatenprofile/Felder betrachten wir überhaupt?)
-    - Übersicht über die gängigen Metadaten-Profile
+    - Übersicht über die gängigen Metadaten-Profile 
       - Prüfung ISO 19139-Profile mund
       - daraus Ableitung minimaler "Standard" der im Rahmen der Studie betrachtet wird  
     - Betrachtung der  möglichen Lösungsansatz
@@ -39,12 +39,19 @@ Topics:
     - Beschränkung der Betrachtung auf wenige MD-Felder
     - Festlegung Framework
     - Training einer Algorithmik über Harvesting von anderen MD-Knoten
+    - Vorgehen DL: 
+      - Beschreibung unseres Ansatzes mit Beispielen TODO SG
+      - Zusammenbringen mund/SopSt DL Experten für OneDay Workshop
+      - Ziel: Ausarbeitung des DL-Ansatzes (MS III)
   - MS IV "Entwicklung eines Proof of Concept"
     - "Harvester" der MD aus mehreren Quellen liest (TODO TA: Verbindung zu Actinia-GDI - GNOS Reader herstellen)
     - "Data-Interpreter" der klassisch MD aus reiner Betrachtung der Daten erfasst
     - "DL-Interpreter" der MD aus Betrachtung aus dem Input des Harvesters mit DL erfasst
     - "Writer" der MD per CSW-T rausschreibt  (TODO TA: Verbindung zu Actinia-GDI - GNOS Writer herstellen)
+    - TODO: Architekturskizze TA entwirft in draw.io, dann teilen (-> Ticket mit Verweis auf https://www.draw.io/)
   - MS V "Evaluation der Ergebnisse & Herausstellung des Verwertungspotentials"
     - Bericht per MS schreiben (Zusammenschau der einzelnen MS)
     - Auswertung Rücklauf der Fragebögen
     - Verwertungspotential 
+- Sonstiges
+  - TODO TA: TODO's aus Protokoll in Git-Tickets überführen und zuständigen zuweisen

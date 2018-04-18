@@ -12,7 +12,7 @@ Topics:
     - TODO TA: FL - 1.2.1. Erstellung Fragebogen soweit umgesetzt?  
     - personalisierte Einladung erforderlich / Selbstregistrierung - [TODO FL fragen](../issues/4)
     - Verteiler
-      - an mFUND Begleitforschung (über WIK, nach Supportletter fragen - TODO PL, TA und SG: Kontakt erfragen)
+      - an mFUND Begleitforschung, über WIK, nach Supportletter fragen - [TODO PL, TA und SG: Kontakt erfragen](../issues/9)
       - Kundenkontakte aller (SopSt, mund, terr)
         - Behörden, größere Organisationen, Universitäten (?)
         - Liste kontaktierter Leute austauschen

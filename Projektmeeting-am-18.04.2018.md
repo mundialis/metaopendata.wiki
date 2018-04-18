@@ -13,18 +13,18 @@ Topics:
     - personalisierte Einladung erforderlich / Selbstregistrierung - [TODO FL fragen](../issues/4)
     - Verteiler
       - an mFUND Begleitforschung, über WIK, nach Supportletter fragen - [TODO PL, TA und SG: Kontakt erfragen](../issues/9)
-      - Kundenkontakte aller (SopSt, mund, terr)
+      - Kundenkontakte aller ([SopSt, mund, terr](../issues/9) )
         - Behörden, größere Organisationen, Universitäten (?)
         - Liste kontaktierter Leute austauschen
       - OpenData & GovData Portale
         - Liste austauschen  
   - Wie gehen wir mit den OpenData Kontakten um?
     - s.o.
-    - Übersichtsliste TODO TA: 1st Draft
+    -[Übersichtsliste TODO TA](../issues/10): 1st Draft
       - ggf. direkter Besuch vor Ort
-- Planung weitere Bearbeitung MS II, III & IV, Ergebnis Zeitplan, soll an TÜV
-  - MS II "Machbarkeit der möglichen Ansätze zur Metadatenautomatisierung" (neue Fragestellung: Welche Metadatenprofile/Felder betrachten wir überhaupt?)
-    - Übersicht über die gängigen Metadaten-Profile 
+- Planung weitere Bearbeitung MS II, III & IV, [Ergebnis Zeitplan, soll an TÜV](../issues/11)
+  - MS II "Machbarkeit der möglichen Ansätze zur Metadatenautomatisierung"
+    - [Übersicht über die gängigen Metadaten-Profile](../issues/12) (neue Fragestellung: Welche Metadatenprofile/Felder betrachten wir überhaupt?)
       - Prüfung ISO 19139-Profile mund
       - daraus Ableitung minimaler "Standard" der im Rahmen der Studie betrachtet wird  
     - Betrachtung der  möglichen Lösungsansatz

@@ -1,4 +1,4 @@
-Treffen am 18.04.2018, 14h30-17h
+Treffen am 18.04.2018, 14h30-16h
 
 Teilnehmer:
 TA, CE, SG, PL, UL

@@ -36,18 +36,18 @@ Topics:
     - [Festlegung Ansatz](../issues/17)/[Architektur(../issues/19)/Tools
     - [Entwicklungskonzept](../issues/18)
   - MS III "Deep Learning"
-    - Beschränkung der Betrachtung auf wenige MD-Felder
-    - Festlegung Framework
-    - Training einer Algorithmik über Harvesting von anderen MD-Knoten
+    - [Beschränkung der Betrachtung auf wenige MD-Felder](../issues/21)
+    - [Festlegung Framework](../issues/22)
+    - [Training einer Algorithmik über Harvesting von anderen MD-Knoten](../issues/23)
     - Vorgehen DL: 
       - Beschreibung unseres Ansatzes mit Beispielen TODO SG
       - Zusammenbringen mund/SopSt DL Experten für OneDay Workshop
       - Ziel: Ausarbeitung des DL-Ansatzes (MS III)
   - MS IV "Entwicklung eines Proof of Concept"
-    - "Harvester" der MD aus mehreren Quellen liest (TODO TA: Verbindung zu Actinia-GDI - GNOS Reader herstellen)
-    - "Data-Interpreter" der klassisch MD aus reiner Betrachtung der Daten erfasst
-    - "DL-Interpreter" der MD aus Betrachtung aus dem Input des Harvesters mit DL erfasst
-    - "Writer" der MD per CSW-T rausschreibt  (TODO TA: Verbindung zu Actinia-GDI - GNOS Writer herstellen)
+    - "[Harvester](../issues/24)" der MD aus mehreren Quellen liest (TODO TA: Verbindung zu Actinia-GDI - GNOS Reader herstellen)
+    - "[Data-Interpreter](../issues/27)" der klassisch MD aus reiner Betrachtung der Daten erfasst
+    - "[DL-Interpreter](../issues/26)" der MD aus Betrachtung aus dem Input des Harvesters mit DL erfasst
+    - "[Writer](../issues/25)" der MD per CSW-T rausschreibt  (TODO TA: Verbindung zu Actinia-GDI - GNOS Writer herstellen)
     - TODO: Architekturskizze TA entwirft in draw.io, dann teilen (-> Ticket mit Verweis auf https://www.draw.io/)
   - MS V "Evaluation der Ergebnisse & Herausstellung des Verwertungspotentials"
     - Bericht per MS schreiben (Zusammenschau der einzelnen MS)

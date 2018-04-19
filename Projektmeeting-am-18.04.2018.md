@@ -48,7 +48,7 @@ Topics:
     - "[Data-Interpreter](../issues/27)" der klassisch MD aus reiner Betrachtung der Daten erfasst
     - "[DL-Interpreter](../issues/26)" der MD aus Betrachtung aus dem Input des Harvesters mit DL erfasst
     - "[Writer](../issues/25)" der MD per CSW-T rausschreibt  (TODO TA: Verbindung zu Actinia-GDI - GNOS Writer herstellen)
-    - TODO: Architekturskizze TA entwirft in draw.io, dann teilen (-> Ticket mit Verweis auf https://www.draw.io/)
+    - TODO: [Architekturskizze](../issues/19) TA entwirft in draw.io, dann teilen (-> Ticket mit Verweis auf https://www.draw.io/)
   - MS V "Evaluation der Ergebnisse & Herausstellung des Verwertungspotentials"
     - Bericht per MS schreiben (Zusammenschau der einzelnen MS)
     - Auswertung Rücklauf der Fragebögen

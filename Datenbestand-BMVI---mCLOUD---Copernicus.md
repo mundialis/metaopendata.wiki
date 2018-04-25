@@ -97,6 +97,8 @@ Weitere Informationen zu den Sentinel-2 (optical) und 1 (radar) metadata *.xml f
 
 _[Wird noch aufbereitet]_
 
+Downlaod von Sentinel-XML Dateien: https://pypi.org/project/sentinelsat/
+
 https://sentinel.esa.int/documents/247904/349490/S2_MSI_Product_Specification.pdf
 und
 

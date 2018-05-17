@@ -8,5 +8,5 @@ Gloassar - dient der Beschreibung von Fachbegriffen und wird für den Projektabs
   * OGC: 	Open Geospatial Consotium, einheitliche Standards des OGC sorgen für einen reibungslosen Workflow 
   * WMS:	Web Map Service, Abrufen von Landkarten über das Internet, häufig OGC-konform
   * WFS:	Web Feature Service, Zugriff auf Geodaten (ausschl. Vektordaten) innerhalb eines GIS
-  * WCS:	Web Coverage Service
+  * WCS:	Web Coverage Service,  
   * GDI:	Geodateninfrastruktur

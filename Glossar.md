@@ -11,6 +11,7 @@ Gloassar - dient der Beschreibung von Fachbegriffen und wird für den Projektabs
   * GIS:        Geographical Information System
   * GNDVI:	Green Normalized Difference Vegetation Index
   * GNOS:	GeoNetwork Open Source
+  * ISO19115:   Eine Norm der Internationalen Organisation für Normung  
   * LULC:	Land Use / Land Cover
   * OGC: 	Open Geospatial Consotium, einheitliche Standards des OGC sorgen für einen reibungslosen Workflow 
   * WMS:	Web Map Service, Abrufen von Landkarten über das Internet, häufig OGC-konform

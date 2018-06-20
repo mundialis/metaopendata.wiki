@@ -12,7 +12,8 @@
     * Data-Interpreter
     * ActiniaGDI-Harvester	
     * Deep-Learning-Interpreter	
-    * ActiniaGDI-CSW-Writer	
+    * ActiniaGDI-CSW-Writer
+    * GeoNetwork OpenSource	
 * Schnittstellenarchitektur	
   * Schnittstelle XY	
     * Datensicht der Schnittstelle	
@@ -81,56 +82,9 @@ Der „Deep-Learning-Interpreter“ ist ein Machine-Learning-Verfahren, das anha
 
 ## Schnittstellenarchitektur
 ### Schnittstelle XY
-Eigenschaft
-Ausprägung
-Art der Kopplung
-□ datei-basiert
-□ datenbank-basiert
-□ service-basiert
-□ Programmierschnittstelle
-Aufruf-Antwort-Verhalten
-□ synchron
-□ asynchron
-Verarbeitungsmodus
-□ online
-□ Batch
-Richtung
-□ eingehend
-□ ausgehend
-Auslöser
-□ Benutzerinteraktion
-□ Geschäftsereignis
-□ Technisches Ereignis
-□ Zeitereignis
-Art der Kopplung
-tbd.
-Aufruf-Antwort-Verhalten
-tbd.
-Verarbeitungsmodus
-tbd.
-Richtung
-tbd.
-Auslöser
-tbd.
-Datensicht der Schnittstelle
-tbd. - hier ggf. das Informations-/Datenmodell innerhalb der Schnittstellenkommunikation beschreiben bzw. benennen (z.B. bei Verwendung von XÖV-Standards oder anderen Schemata)
-Schnittstellenfunktionalität
-Schnittstellenlogik
-tbd. - hier ggf. Berechnungs-/Mapping-Vorschriften und Vor-/Nachearbeitungslogik beschreiben.
-Schnittstellenprotokoll
-tbd. - Protokoll(e) benennen und ggf. beschreiben.
-Fehlererkennung und -behandlung
-tbd. - hier Prüfungen / Validierungen / Plausilitäten, Fehlercodes, deren Bedeutung und Fehlerbehandlung beschreiben.
-Zuordnung von Prozessen, Anwendungsfällen, Komponenten
-tbd. - hier die Use Cases / Anwendungsfälle / Komponenten benennen, die die Schnittstelle nutzen.
-Datenarchitektur
-Logisches Datenmodell
-tbd. - das / die logische(n) Datenmodell(e) der Lösung
-Physisches Datenmodell
-tbd. - das / die physische(n) Datenmodell(e) der Lösung
-Datenbank
-tbd. - Benennung des DBMS und Beschreibung dessen Konfiguration.
-Mengengerüst
-tbd. - Angaben zum Datenvolumen und Beschreibung der berücksichtigten / angenommenen Entwicklung der Mengen.
+
+
+
+
 
 

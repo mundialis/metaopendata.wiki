@@ -1,31 +1,31 @@
 **# Inhalt**
 
 * Einleitung	
-* Über dieses Dokument	
+  * Über dieses Dokument	
 * Aufgabenstellung und Rahmenbedingungen	
-* Ausgangssituation	
-* Innovationsbezug & Gesamtziel des Vorhabens	
+  * Ausgangssituation	
+  * Innovationsbezug & Gesamtziel des Vorhabens	
 * Software-Architektur	
-* Logischer Systemkontext	
-* Komponentenüberblick
-* Komponentenbeschreibung	
-* Data-Interpreter
-* ActiniaGDI-Harvester	
-* Deep-Learning-Interpreter	
-* ActiniaGDI-CSW-Writer	
+  * Logischer Systemkontext	
+  * Komponentenüberblick
+  * Komponentenbeschreibung	
+    * Data-Interpreter
+    * ActiniaGDI-Harvester	
+    * Deep-Learning-Interpreter	
+    * ActiniaGDI-CSW-Writer	
 * Schnittstellenarchitektur	
-* Schnittstelle XY	
-* Datensicht der Schnittstelle	
-* Schnittstellenfunktionalität	
-* Schnittstellenlogik
-* Schnittstellenprotokoll	
-* Fehlererkennung und -behandlung	
-* Zuordnung von Prozessen, Anwendungsfällen, Komponenten	
+  * Schnittstelle XY	
+    * Datensicht der Schnittstelle	
+    * Schnittstellenfunktionalität	
+      * Schnittstellenlogik
+      * Schnittstellenprotokoll	
+      * Fehlererkennung und -behandlung	
+      * Zuordnung von Prozessen, Anwendungsfällen, Komponenten	
 * Datenarchitektur	
-* Logisches Datenmodell	
-* Physisches Datenmodell	
-* Datenbank	
-* Mengengerüst	
+  * Logisches Datenmodell	
+  * Physisches Datenmodell	
+  * Datenbank	
+  * Mengengerüst	
 
 ## Einleitung
 ### Über dieses Dokument

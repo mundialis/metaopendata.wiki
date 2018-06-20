@@ -86,19 +86,19 @@ Der „Deep-Learning-Interpreter“ ist ein Machine-Learning-Verfahren, das anha
 | Eigenschaft  | Ausprägung |
 | ------------- | ------------- |
 | Art der Kopplung  | □ datei-basiert
-□ datenbank-basiert
-□ service-basiert
-□ Programmierschnittstelle  |
+                      □ datenbank-basiert
+                      □ service-basiert
+                      □ Programmierschnittstelle  |
 | Aufruf-Antwort-Verhalten  | □ synchron
-□ asynchron  |
+                              □ asynchron  |
 | Verarbeitungsmodus  | □ online
-□ Batch  |
+                        □ Batch  |
 | Richtung  | □ eingehend
-□ ausgehend  |
+              □ ausgehend  |
 | Auslöser  | □ Benutzerinteraktion
-□ Geschäftsereignis
-□ Technisches Ereignis
-□ Zeitereignis  |
+              □ Geschäftsereignis
+              □ Technisches Ereignis
+              □ Zeitereignis  |
 
 
 

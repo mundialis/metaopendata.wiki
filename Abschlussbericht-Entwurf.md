@@ -83,8 +83,22 @@ Der „Deep-Learning-Interpreter“ ist ein Machine-Learning-Verfahren, das anha
 ## Schnittstellenarchitektur
 ### Schnittstelle XY
 
-
-
+| Eigenschaft  | Ausprägung |
+| ------------- | ------------- |
+| Art der Kopplung  | □ datei-basiert
+□ datenbank-basiert
+□ service-basiert
+□ Programmierschnittstelle  |
+| Aufruf-Antwort-Verhalten  | □ synchron
+□ asynchron  |
+| Verarbeitungsmodus  | □ online
+□ Batch  |
+| Richtung  | □ eingehend
+□ ausgehend  |
+| Auslöser  | □ Benutzerinteraktion
+□ Geschäftsereignis
+□ Technisches Ereignis
+□ Zeitereignis  |
 
 
 

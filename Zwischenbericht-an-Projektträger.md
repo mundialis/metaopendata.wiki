@@ -2,6 +2,7 @@
 Im Zuge der erfolgten Veröffentlichungen und Vorträge wurde das Projekt von diversen Stellen, insbesondere von den untereinander stark vernetzten OpenData-Portalen verschiedener Städte und Verwaltungen (OpenData Bonn, Köln, Düsseldorf, NRW) wahrgenommen und beobachtet. Erste Gespäche in Richtung Finanzierung einer Implementierung eines produktiv einsetzbaren Systems sind erfolgt.
 Das Projekt hat eine eigene Webseite, die unter
 * https://mundialis.github.io/metaopendata/
+
 aufrufbar ist.
 
 ## Vorträge zum Projekt:

@@ -5,6 +5,20 @@
 * Aufgabenstellung und Rahmenbedingungen	
   * Ausgangssituation	
   * Innovationsbezug & Gesamtziel des Vorhabens	
+* Ergebnisse der Umfrage 
+  * Nutzer
+  * Anforderungen
+* Projektarchitektur
+...
+* 
+* Projektverlauf und Ergebnisse
+  * AP I Datentypisierung
+  * AP II Erarbeitung und Evaluation der Machbarkeit der möglichen Ansätze zur Metadatenautomatisierung
+  * AP III Deep-Learning
+  * AP IV Entwicklung eines Proof of Concept
+  * AP V Evaluation der Ergebnisse und Herausstellung des Verwertungspotentials
+
+
 
 ## Einleitung
 ### Über dieses Dokument

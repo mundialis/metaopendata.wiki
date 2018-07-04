@@ -13,12 +13,18 @@
   * Schnittstellenarchitektur
   * Datenarchitektur 
 * Deep-Learning-Komponente
+  * ...
+* GeoNetworkOpenSource
+  * Metadatenklassifizierung
+  * Data-Harvesting
 * Projektverlauf und Ergebnisse
   * AP I Datentypisierung
   * AP II Erarbeitung und Evaluation der Machbarkeit der möglichen Ansätze zur Metadatenautomatisierung
   * AP III Deep-Learning
   * AP IV Entwicklung eines Proof of Concept
   * AP V Evaluation der Ergebnisse und Herausstellung des Verwertungspotentials
+* Projektergebnisse
+* Ausblick (zum weiteren Vorgehen)
 
 
 

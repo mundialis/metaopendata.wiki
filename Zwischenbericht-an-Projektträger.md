@@ -6,7 +6,7 @@ Das Projekt hat eine eigene Webseite, die unter
 aufrufbar ist.
 
 ## Vorträge zum Projekt:
-* FOSSGIS 2018: "OpenMetaData - Metadaten manuell erzeugen war gestern"   
+* FOSSGIS 2018: "MetaOpenData - Metadaten manuell erzeugen war gestern"   
   * Link zum Programm: https://fossgis-konferenz.de/2018/programm/event.php?id=5276
   * Link zum Vortrag: https://www.youtube.com/watch?v=RY71hnemvWc&list=PLTli5-lbeoibGlJTN6VpWeDEaGvCxbaYe&index=47&t=0s
 * Sopra Steria Consulting JobNight in Frankfurt/Main: "Verkehr auf neuronalen Netzen - Anwendung von Deep Learning und Co."

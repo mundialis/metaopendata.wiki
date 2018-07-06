@@ -31,15 +31,15 @@ Damit wurde neben Arbeitspaket I (AP I) mittlerweile große Fortschritte in den 
 Agile Projektbearbeitung erfordert eine engmaschige Kommunikation der Projektbeteiligten untereinander. Dazu wurde jeweils hausintern ein sogenanntes "Daily" eingeführt, wo die anstehenden Teilaufgaben (Tickets) besprochen und das Vorgehen unter den Projektbeteiligten abgestimmt werden. Darüberhinaus gibt es einen wöchentlichen Telefontermin mit allen Projektbeteiligten (mundialis und Sopra Steria) sowie mittlerweile mehrere halbtägige Projekttreffen, in dem das generelle Vorgehen abgestimmt wurde und Teilaufgaben in Form von Tickets erstellt und diskutiert werden.
 
 ## Prototyp
-Parallel zur Projektbearbeitung wurde geschaut, inwieweit sich Synergien mit thematisch benachbarten Projekten schaffen lassen. Dies wurde insbesondere auf den Bereich des Prototypen angewendet. Insbesondere in der OpenSOurce-Welt macht es Sinn, Komponenten, die in einem Projekt entwickelt werden, ber andere projekte weiter zu entwickeln und in den spezifischen Projekten so anzupassen, dass diese für das jeweilige Projekt eingesetzt werden müssen. Insgesamt sind wir sehr optimistisch, das der Prototyp einen wesentlich größeren funktionalen Umfang haben wird, als ursprünglich angedacht. 
+Parallel zur Projektbearbeitung wurde untersucht, inwieweit sich Synergien mit thematisch benachbarten Projekten schaffen lassen. Dies wurde insbesondere auf den Bereich des Prototypen angewendet. Insbesondere in der Open-Source-Welt macht es Sinn, Komponenten, die in einem Projekt entwickelt werden, für andere Projekte weiter zu entwickeln und in den spezifischen Projekten so anzupassen, dass diese für das jeweilige Projekt eingesetzt werden müssen. Insgesamt sind wir sehr optimistisch, das der Prototyp einen wesentlich größeren funktionalen Umfang haben wird, als ursprünglich angedacht. 
 
 - S K I Z Z E - 
 
-Die oben abgebildete  Architekturskzze zeigt die vorgesehene Architektur des Prototypen. Damit wird ein komplett funktionales System im Rahmen des Projektes erstellt, die größte Beschränkung liegt darin, das lediglich eine Submenge eines vollständigen Metadaten-Profils betrachtet wird.
+Die oben abgebildete  Skizze zeigt die vorgesehene Architektur des Prototypen. Damit wird ein komplett funktionales System im Rahmen des Projektes erstellt. Die größte Beschränkung liegt darin, dass lediglich eine Teilmenge eines vollständigen Metadaten-Profils betrachtet wird.
 
 ## Zeitplan 
-Aufgrund von Sommerurlauben der Projektbeteiligten und einem erwartungsmäßigen Anstieg der Nachfrage wird angestrebt, die maßgeblichen Arbeiten am Projekt Ende Juli 2018 abzuschliessen.
-Anfang Juli wird es einen gemeinsamen Workshop der im Projekt involvierten Entwickler zum Thema Deeplearning/KI geben. In diesem Rahmen soll die DL-Komponente möglichst final entwickelt und an den bestehenden Prototypen angebunden werden.  
+Aufgrund von Sommerurlauben der Projektbeteiligten und einem erwartungsgemäßen Anstieg der Nachfrage wird angestrebt, die maßgeblichen Arbeiten am Projekt Ende Juli 2018 abzuschließen.
+Anfang Juli wird es einen gemeinsamen Workshop der im Projekt involvierten Entwickler zum Thema Deep Learning/KI geben. In diesem Rahmen soll die DL-Komponente möglichst final entwickelt und an den bestehenden Prototypen angebunden werden.  
 
 
 

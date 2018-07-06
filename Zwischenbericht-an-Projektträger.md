@@ -1,5 +1,5 @@
 # Wahrnehmung
-Im Zuge der erfolgten Veröffentlichungen und Vorträge wurde das Projekt von diversen Stellen, insbesondere von den untereinander stark vernetzten Open-Data-Portalen verschiedener Städte und Verwaltungen (Open-Data Bonn, Köln, Düsseldorf, NRW) wahrgenommen und beobachtet. Erste Gespräche in Richtung Finanzierung einer Implementierung eines produktiv einsetzbaren Systems sind erfolgt.
+Im Zuge der erfolgten Veröffentlichungen und Vorträge wurde das Projekt von diversen Stellen, insbesondere von den untereinander stark vernetzten Open-Data-Portalen verschiedener Städte und Verwaltungen (Open Data Bonn, Köln, Düsseldorf, NRW) wahrgenommen und beobachtet. Erste Gespräche in Richtung Finanzierung einer Implementierung eines produktiv einsetzbaren Systems sind erfolgt.
 Das Projekt hat eine eigene Webseite, die unter
 * https://mundialis.github.io/metaopendata/
 

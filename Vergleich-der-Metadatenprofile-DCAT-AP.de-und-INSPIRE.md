@@ -28,8 +28,7 @@
 | gmd:identificationInfo[1]/*/gmd:descriptiveKeywords/*/gmd:keyword | Schlüsselwörter zum Datensatz |
 | gmd:identificationInfo[1]/*/gmd:extent/*/gmd:geographicElement/gmd:EX_GeographicBoundingBox | Räumliche Abdeckung des Datensatzes |
 | gmd:identificationInfo[1]/*/gmd:extent/*/gmd:temporalElement/*/gmd:extent/gml:TimePeriod | Gültigkeitszeitraum |
-| 
- ./gmd:identificationInfo[1]/*/gmd:citation/gmd:CI_Citation/gmd:date/gmd:CI_Date[gmd:dateType/gmd:CI_DateTypeCode/(@codeList='http://www.isotc211.org/2005/resources/codeList.xml#CI_DateTypeCode' and (@codeListValue='creation'))]/gmd:date/gco:Date | Erstellungsdatum |
+| ./gmd:identificationInfo[1]/*/gmd:citation/gmd:CI_Citation/gmd:date/gmd:CI_Date[gmd:dateType/gmd:CI_DateTypeCode/(@codeList='http://www.isotc211.org/2005/resources/codeList.xml#CI_DateTypeCode' and (@codeListValue='creation'))]/gmd:date/gco:Date | Erstellungsdatum |
 | gmd:dataQualityInfo/*/gmd:lineage/*/gmd:statement | Info zur Datenqualität |
 |./gmd:identificationInfo/*/gmd:MD_DataIdentification/*/gmd:spatialResolution | Räumliche Auflösung |
 | gmd:dataQualityInfo/*/gmd:report/*/gmd:result | Konformität zu Interoperabilitätsanforderungen |

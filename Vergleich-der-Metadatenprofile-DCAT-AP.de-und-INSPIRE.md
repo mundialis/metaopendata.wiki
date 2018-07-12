@@ -44,7 +44,7 @@ Die technischen Richtlinien zur Umsetzung von INSPIRE-Metadaten geben derzeit au
 | gmd:characterSet/gmd:MD_CharacterSetCode | Encoding |
 | gmd:distributionFormat/gmd:MD_Format | Datenformat |
 | gmd:citation/gmd:CI_Citation/gmd:date/gmd:CI_Date/gmd:date | Erstellungsdatum / letzte Revision |
-|./gmd:identificationInfo/*/gmd:MD_DataIdentification/*/gmd:spatialResolution | Räumliche Auflösung |
+| gmd:spatialResolution | Räumliche Auflösung |
 | gmd:dataQualityInfo/gmd:DQ:DataQuality/gmd:report/gmd:DQ_DomainConsistency/gmd:result | Infos zur Datenqualität |
 | gmd:lineage/gmd:LI_Lineage/gmd:statement | Qualitätssicherungsverfahren |
 |gmd:accessConstraints/gmd:MD_RestrictionCode | Zugriffsbedingungen |
@@ -53,23 +53,22 @@ Die technischen Richtlinien zur Umsetzung von INSPIRE-Metadaten geben derzeit au
 | gmd:pointOfContact/gmd:CI_ResponsibleParty/gmd:contactInfo/gmd:CI_Contact/gmd:address/gmd:CI_Address/gmd:electronicMailAddress | Kontakt-E-Mailadresse |
 | gmd:pointOfContact/gmd:CI_ResponsibleParty/gmd:role/gmd:CI_RoleCode | Festlegung der Rolle der verantwortlichen Stelle |
 | gmd:MD_Metadata/gmd:dateStamp | Aktualisierungsdatum |
-| gmd:MD_Metadata/gmd:language/gmd:LanguageCode | Sprache des Metadatensatzes |
 
 ## Näherer Vergleich der beiden Profile
 Die folgende Tabelle zeigt eine Zusammenschau der Pflichtelementen. Zusätzlich wurden die im jeweils anderen Profil optionalen Entsprechungen zu den Pflichtfeldern hinzugefügt.
 
-| Feld DCAT-AP.de  | Beschreibung DCAT-AP.de | Verpflichtungsgrad (P,O) |
-| ------------- | ------------- | ------------- |
-| foaf:Agent/foaf:name | Verantwortliche Stelle ||
-| skos:Concept/skos:prefLabel | Kategorie ||
-| skos:ConceptScheme/dct:title | Kategorieschema ||
-| dcat:Catalog/dct:description | Katalogbeschreibung ||
-| dcat:Catalog/dct:publisher | Katalogbereitsteller ||
-| dcat:Catalog/dct:title | Katalogbezeichnung ||
-| dcat:CatalogRecord/dct:modified | Aktualisierungsdatum ||
-| dcat:CatalogRecord/foaf:primaryTopic | Verknüpfung mit der Datenstruktur ||
-| spdx:Checksum/spdx:checksumValue | Prüfsumme ||
-| spdx:Checksum/spdx:algorithm | Prüfsummenalgorithmus ||
-| dcat:Dataset/dct:description | Datenstrukturbeschreibung ||
-| dcat:Dataset/dct:title | Datenstrukturbezeichnung ||
-| dcat:Distribution/dcat:accessURL | Distribution ||
+| Feld DCAT-AP.de  | Beschreibung DCAT-AP.de | Verpflichtungsgrad DCAT-AP.de (P,O) |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| foaf:Agent/foaf:name | Verantwortliche Stelle | P | gmd:pointOfContact/gmd:CI_ResponsibleParty/gmd:organisationName | Verantwortliche Stelle | P |
+| skos:Concept/skos:prefLabel | Kategorie | P | gmd:topicCategory | Thema des Datensates | P |
+| skos:ConceptScheme/dct:title | Kategorieschema | P | - | - | - |
+| dcat:Catalog/dct:description | Katalogbeschreibung | P | - | Über den Metadatendienst möglich | - |
+| dcat:Catalog/dct:publisher | Katalogbereitsteller | P | - | Über den Metadatendienst möglich | - |
+| dcat:Catalog/dct:title | Katalogbezeichnung | P | - | Über den Metadatendienst möglich | - |
+| dcat:CatalogRecord/dct:modified | Aktualisierungsdatum | P | gmd:MD_Metadata/gmd:dateStamp | Aktualisierungsdatum | P |
+| dcat:CatalogRecord/foaf:primaryTopic | Verknüpfung mit der Datenstruktur | P | - | - | - |
+| spdx:Checksum/spdx:checksumValue | Prüfsumme | P | - | - | - |
+| spdx:Checksum/spdx:algorithm | Prüfsummenalgorithmus | P | - | - | - |
+| dcat:Dataset/dct:description | Datenstrukturbeschreibung | P | gmd:abstract | Beschreibung der Ressource | P |
+| dcat:Dataset/dct:title | Datenstrukturbezeichnung | P | | gmd:citation/gmd:CI_Citation/gmd:title | Titel der Ressource | P |
+| dcat:Distribution/dcat:accessURL | Distribution | P | gmd:distributionInfo/*/gmd:transferOptions/*/gmd:onLine/gmd:CI_OnlineResource/gmd:linkage/gmd:URL | URL zum Datensatz | P |

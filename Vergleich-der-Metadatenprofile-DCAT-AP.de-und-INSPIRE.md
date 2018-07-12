@@ -83,8 +83,7 @@ Die folgende Tabelle zeigt eine Zusammenschau der Pflichtelementen. Zusätzlich 
 | dcatde:politicalGe
 ocodingLevelURI | Ebene der geopolitischen Abdeckung | O | gmd:spatialResolution | Räumliche Auflösung | P |
 | dct:conformsTo | Application Profile der Daten | O | gmd:dataQualityInfo/gmd:DQ:DataQuality/gmd:report/gmd:DQ_DomainConsistency/gmd:result | Infos zur Datenqualität | P |
-| dcatde:qualityProc
-essURI | Qualitätssicherungsverfahren | O | gmd:lineage/gmd:LI_Lineage/gmd:statement | Qualitätssicherungsverfahren | P |
+| dcatde:qualityProcessURI | Qualitätssicherungsverfahren | O | gmd:lineage/gmd:LI_Lineage/gmd:statement | Qualitätssicherungsverfahren | P |
 | dct:rights | Nutzungsbestimmungen | O | gmd:accessConstraints/gmd:MD_RestrictionCode | Zugriffsbedingungen | P |
 | dct:rights | Nutzungsbestimmungen | O | gmd:otherConstraints/gmx:Anchor | Detaillierung der Zugriffsbedingungen | P |
 | dcat:contactPoint | Kontakt | O | gmd:pointOfContact/gmd:CI_ResponsibleParty/gmd:contactInfo/gmd:CI_Contact/gmd:address/gmd:CI_Address/gmd:electronicMailAddress | Kontakt-E-Mailadresse | P |

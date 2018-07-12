@@ -66,7 +66,7 @@ Die folgende Tabelle zeigt eine Zusammenschau der Pflichtelementen. Zusätzlich 
 | dcat:CatalogRecord/dct:modified | Aktualisierungsdatum | P | gmd:MD_Metadata/gmd:dateStamp | Aktualisierungsdatum | P |
 | dcat:CatalogRecord/foaf:primaryTopic | Verknüpfung mit der Datenstruktur | P | - | - | - |
 | dcat:Dataset/dct:description | Datenstrukturbeschreibung | P | gmd:abstract | Beschreibung der Ressource | P |
-| dcat:Dataset/dct:title | Datenstrukturbezeichnung | P | | gmd:citation/gmd:CI_Citation/gmd:title | Titel der Ressource | P |
+| dcat:Dataset/dct:title | Datenstrukturbezeichnung | P | gmd:citation/gmd:CI_Citation/gmd:title | Titel der Ressource | P |
 | dcat:Distribution/dcat:accessURL | Distribution | P | gmd:distributionInfo/*/gmd:transferOptions/*/gmd:onLine/gmd:CI_OnlineResource/gmd:linkage/gmd:URL | URL zum Datensatz | P |
 | dct:type | Typ der Datenstruktur | O | gmd:hierarchyLevel/gmd:MD_ScopeCode/@codeListValue | Typ der beschriebenen Ressource | P |
 | dct:identifier | ID | O | gmd:citation/gmd:CI_Citation/gmd:identifier/*/gmd:code | Identifikator für Datensatz | P |

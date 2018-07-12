@@ -57,7 +57,7 @@ Die technischen Richtlinien zur Umsetzung von INSPIRE-Metadaten geben derzeit au
 ## Näherer Vergleich der beiden Profile
 Die folgende Tabelle zeigt eine Zusammenschau der Pflichtelementen. Zusätzlich wurden die im jeweils anderen Profil optionalen Entsprechungen zu den Pflichtfeldern hinzugefügt.
 
-| Feld DCAT-AP.de  | Beschreibung DCAT-AP.de | Verpflichtungsgrad DCAT-AP.de (P,O) |
+| Feld DCAT-AP.de  | Beschreibung DCAT-AP.de | Verpflichtungsgrad DCAT-AP.de (P,O) | Feld INSPIRE | Beschreibung INSPIRE | Verpflichtungsgrad INSPIRE (P,O) |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | foaf:Agent/foaf:name | Verantwortliche Stelle | P | gmd:pointOfContact/gmd:CI_ResponsibleParty/gmd:organisationName | Verantwortliche Stelle | P |
 | skos:Concept/skos:prefLabel | Kategorie | P | gmd:topicCategory | Thema des Datensates | P |

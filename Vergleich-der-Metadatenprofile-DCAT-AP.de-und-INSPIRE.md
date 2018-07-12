@@ -17,8 +17,6 @@ Das Metadatenprofil DCAT-AP.de dient der Beschreibung von Verwaltungsdaten. Deme
 | dcat:Catalog/dct:title | Katalogbezeichnung |
 | dcat:CatalogRecord/dct:modified | Aktualisierungsdatum |
 | dcat:CatalogRecord/foaf:primaryTopic | Verknüpfung mit der Datenstruktur |
-| spdx:Checksum/spdx:checksumValue | Prüfsumme |
-| spdx:Checksum/spdx:algorithm | Prüfsummenalgorithmus |
 | dcat:Dataset/dct:description | Datenstrukturbeschreibung |
 | dcat:Dataset/dct:title | Datenstrukturbezeichnung |
 | dcat:Distribution/dcat:accessURL | Distribution |
@@ -35,8 +33,8 @@ Die technischen Richtlinien zur Umsetzung von INSPIRE-Metadaten geben derzeit au
 | gmd:citation/gmd:CI_Citation/gmd:title | Titel der Ressource |
 | gmd:abstract | Beschreibung der Ressource |
 | gmd:topicCategory | Thema des Datensates |
-| gmd:descriptiveKeywords/gmd:MD_Keywords/gmd:thesaurusName/gmd:CI_Citation | Katalog für Schlüsselwörter |
-| gmd:descriptiveKeywords/gmd:MD_Keywords | Schlüsselwörter zum Datensatz |
+| gmd:descriptiveKeywords/gmd:MD_Keywords/gmd:thesaurusName/gmd:CI_Citation | Katalog für Schlagwörter|
+| gmd:descriptiveKeywords/gmd:MD_Keywords | Schlagwörter zum Datensatz |
 | gmd:extent/gmd:EX_Extent/gmd:geographicElement/gmd:EX_GeographicBoundingBox | Räumliche Abdeckung des Datensatzes |
 | gmd:referenceSystemInfo/gmd:MD_ReferenceSystem/gmd:referenceSystemIdentifier/gmd:RS_Identifier | Genutztes Koordinatenreferenzsystem |
 | gmd:spatialRepresentationType/gmd:MD_SpatialRepresentationTypeCode | Geodatentyp |
@@ -67,27 +65,27 @@ Die folgende Tabelle zeigt eine Zusammenschau der Pflichtelementen. Zusätzlich 
 | dcat:Catalog/dct:title | Katalogbezeichnung | P | - | Über den Metadatendienst möglich | - |
 | dcat:CatalogRecord/dct:modified | Aktualisierungsdatum | P | gmd:MD_Metadata/gmd:dateStamp | Aktualisierungsdatum | P |
 | dcat:CatalogRecord/foaf:primaryTopic | Verknüpfung mit der Datenstruktur | P | - | - | - |
-| spdx:Checksum/spdx:checksumValue | Prüfsumme | P | - | - | - |
-| spdx:Checksum/spdx:algorithm | Prüfsummenalgorithmus | P | - | - | - |
 | dcat:Dataset/dct:description | Datenstrukturbeschreibung | P | gmd:abstract | Beschreibung der Ressource | P |
 | dcat:Dataset/dct:title | Datenstrukturbezeichnung | P | | gmd:citation/gmd:CI_Citation/gmd:title | Titel der Ressource | P |
 | dcat:Distribution/dcat:accessURL | Distribution | P | gmd:distributionInfo/*/gmd:transferOptions/*/gmd:onLine/gmd:CI_OnlineResource/gmd:linkage/gmd:URL | URL zum Datensatz | P |
-| - | - | - | - | gmd:hierarchyLevel/gmd:MD_ScopeCode/@codeListValue | Typ der beschriebenen Ressource | P |
-| | | | | gmd:citation/gmd:CI_Citation/gmd:identifier/*/gmd:code | Identifikator für Datensatz | P |
-| | | | | gmd:language/gmd:LanguageCode | Sprache des Datensatzes | P |
-| | | | gmd:descriptiveKeywords/gmd:MD_Keywords/gmd:thesaurusName/gmd:CI_Citation | Katalog für Schlüsselwörter | P |
-| | | | gmd:descriptiveKeywords/gmd:MD_Keywords | Schlüsselwörter zum Datensatz | P |
-| | | | gmd:extent/gmd:EX_Extent/gmd:geographicElement/gmd:EX_GeographicBoundingBox | Räumliche Abdeckung des Datensatzes | P |
-| | | | gmd:referenceSystemInfo/gmd:MD_ReferenceSystem/gmd:referenceSystemIdentifier/gmd:RS_Identifier | Genutztes Koordinatenreferenzsystem | P |
-| | | | gmd:spatialRepresentationType/gmd:MD_SpatialRepresentationTypeCode | Geodatentyp | P |
-| | | | gmd:referenceSystemInfo/gmd:MD_ReferenceSystem/gmd:referenceSystemIdentifier/gmd:RS_Identifier | Genutztes temporales Referenzsystem | P |
-| | | | gmd:characterSet/gmd:MD_CharacterSetCode | Encoding | P |
-| | | | gmd:distributionFormat/gmd:MD_Format | Datenformat | P |
-| | | | gmd:citation/gmd:CI_Citation/gmd:date/gmd:CI_Date/gmd:date | Erstellungsdatum / letzte Revision | P |
-| | | | gmd:spatialResolution | Räumliche Auflösung | P |
-| | | | gmd:dataQualityInfo/gmd:DQ:DataQuality/gmd:report/gmd:DQ_DomainConsistency/gmd:result | Infos zur Datenqualität | P |
-| | | | gmd:lineage/gmd:LI_Lineage/gmd:statement | Qualitätssicherungsverfahren | P |
-| | | | gmd:accessConstraints/gmd:MD_RestrictionCode | Zugriffsbedingungen | P |
-| | | | gmd:otherConstraints/gmx:Anchor | Detaillierung der Zugriffsbedingungen | P |
-| | | | gmd:pointOfContact/gmd:CI_ResponsibleParty/gmd:contactInfo/gmd:CI_Contact/gmd:address/gmd:CI_Address/gmd:electronicMailAddress | Kontakt-E-Mailadresse | P |
-| | | | gmd:pointOfContact/gmd:CI_ResponsibleParty/gmd:role/gmd:CI_RoleCode | Festlegung der Rolle der verantwortlichen Stelle | P |
+| dct:type | Typ der Datenstruktur | O | gmd:hierarchyLevel/gmd:MD_ScopeCode/@codeListValue | Typ der beschriebenen Ressource | P |
+| dct:identifier | ID | O | gmd:citation/gmd:CI_Citation/gmd:identifier/*/gmd:code | Identifikator für Datensatz | P |
+| dct:language | Sprache des Datensatzes | O | gmd:language/gmd:LanguageCode | Sprache des Datensatzes | P |
+| - | - | - | gmd:descriptiveKeywords/gmd:MD_Keywords/gmd:thesaurusName/gmd:CI_Citation | Katalog für Schlagwörter| P |
+| dcat:keyword | Schlagwort | O | gmd:descriptiveKeywords/gmd:MD_Keywords | Schlagwörterzum Datensatz | P |
+| dct:spatial | Räumliche Abdeckung | O | gmd:extent/gmd:EX_Extent/gmd:geographicElement/gmd:EX_GeographicBoundingBox | Räumliche Abdeckung des Datensatzes | P |
+| - | - | - | gmd:referenceSystemInfo/gmd:MD_ReferenceSystem/gmd:referenceSystemIdentifier/gmd:RS_Identifier | Genutztes Koordinatenreferenzsystem | P |
+| - | - | - | gmd:spatialRepresentationType/gmd:MD_SpatialRepresentationTypeCode | Geodatentyp | P |
+| - | - | - | gmd:referenceSystemInfo/gmd:MD_ReferenceSystem/gmd:referenceSystemIdentifier/gmd:RS_Identifier | Genutztes temporales Referenzsystem | P |
+| - | - | - | gmd:characterSet/gmd:MD_CharacterSetCode | Encoding | P |
+| dct:format | Datenformat | O | gmd:distributionFormat/gmd:MD_Format | Datenformat | P |
+| dct:issued | Veröffentlichungsdatum | O | gmd:citation/gmd:CI_Citation/gmd:date/gmd:CI_Date/gmd:date | Erstellungsdatum / letzte Revision | P |
+| dcatde:politicalGe
+ocodingLevelURI | Ebene der geopolitischen Abdeckung | O | gmd:spatialResolution | Räumliche Auflösung | P |
+| dct:conformsTo | Application Profile der Daten | O | gmd:dataQualityInfo/gmd:DQ:DataQuality/gmd:report/gmd:DQ_DomainConsistency/gmd:result | Infos zur Datenqualität | P |
+| dcatde:qualityProc
+essURI | Qualitätssicherungsverfahren | O | gmd:lineage/gmd:LI_Lineage/gmd:statement | Qualitätssicherungsverfahren | P |
+| dct:rights | Nutzungsbestimmungen | O | gmd:accessConstraints/gmd:MD_RestrictionCode | Zugriffsbedingungen | P |
+| dct:rights | Nutzungsbestimmungen | O | gmd:otherConstraints/gmx:Anchor | Detaillierung der Zugriffsbedingungen | P |
+| dcat:contactPoint | Kontakt | O | gmd:pointOfContact/gmd:CI_ResponsibleParty/gmd:contactInfo/gmd:CI_Contact/gmd:address/gmd:CI_Address/gmd:electronicMailAddress | Kontakt-E-Mailadresse | P |
+| dcat:contactPoint | Kontakt | O | gmd:pointOfContact/gmd:CI_ResponsibleParty/gmd:role/gmd:CI_RoleCode | Festlegung der Rolle der verantwortlichen Stelle | P |

@@ -72,7 +72,7 @@ Die folgende Tabelle zeigt eine Zusammenschau der Pflichtelementen. Zusätzlich 
 | dcat:Dataset/dct:description | Datenstrukturbeschreibung | P | gmd:abstract | Beschreibung der Ressource | P |
 | dcat:Dataset/dct:title | Datenstrukturbezeichnung | P | | gmd:citation/gmd:CI_Citation/gmd:title | Titel der Ressource | P |
 | dcat:Distribution/dcat:accessURL | Distribution | P | gmd:distributionInfo/*/gmd:transferOptions/*/gmd:onLine/gmd:CI_OnlineResource/gmd:linkage/gmd:URL | URL zum Datensatz | P |
-| | | | | gmd:hierarchyLevel/gmd:MD_ScopeCode/@codeListValue | Typ der beschriebenen Ressource | P |
+| - | - | - | - | gmd:hierarchyLevel/gmd:MD_ScopeCode/@codeListValue | Typ der beschriebenen Ressource | P |
 | | | | | gmd:citation/gmd:CI_Citation/gmd:identifier/*/gmd:code | Identifikator für Datensatz | P |
 | | | | | gmd:language/gmd:LanguageCode | Sprache des Datensatzes | P |
 | | | | gmd:descriptiveKeywords/gmd:MD_Keywords/gmd:thesaurusName/gmd:CI_Citation | Katalog für Schlüsselwörter | P |
@@ -89,5 +89,5 @@ Die folgende Tabelle zeigt eine Zusammenschau der Pflichtelementen. Zusätzlich 
 | | | | gmd:lineage/gmd:LI_Lineage/gmd:statement | Qualitätssicherungsverfahren | P |
 | | | | gmd:accessConstraints/gmd:MD_RestrictionCode | Zugriffsbedingungen | P |
 | | | | gmd:otherConstraints/gmx:Anchor | Detaillierung der Zugriffsbedingungen | P |
-| | | | gmd:pointOfContact/gmd:CI_ResponsibleParty/gmd:contactInfo/gmd:CI_Contact/gmd:address/gmd:CI_Address/gmd:electronicMailAddress | Kontakt-E-Mailadresse |
-| | | | gmd:pointOfContact/gmd:CI_ResponsibleParty/gmd:role/gmd:CI_RoleCode | Festlegung der Rolle der verantwortlichen Stelle |
+| | | | gmd:pointOfContact/gmd:CI_ResponsibleParty/gmd:contactInfo/gmd:CI_Contact/gmd:address/gmd:CI_Address/gmd:electronicMailAddress | Kontakt-E-Mailadresse | P |
+| | | | gmd:pointOfContact/gmd:CI_ResponsibleParty/gmd:role/gmd:CI_RoleCode | Festlegung der Rolle der verantwortlichen Stelle | P |

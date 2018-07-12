@@ -34,7 +34,7 @@ Die technischen Richtlinien zur Umsetzung von INSPIRE-Metadaten geben derzeit au
 | gmd:language/gmd:LanguageCode | Sprache des Datensatzes |
 | gmd:citation/gmd:CI_Citation/gmd:title | Titel der Ressource |
 | gmd:abstract | Beschreibung der Ressource |
-| ./gmd:identificationInfo[1]/*/gmd:topicCategory | Thema des Datensates |
+| gmd:topicCategory | Thema des Datensates |
 | gmd:descriptiveKeywords/gmd:MD_Keywords/gmd:thesaurusName/gmd:CI_Citation | Katalog für Schlüsselwörter |
 | gmd:descriptiveKeywords/gmd:MD_Keywords | Schlüsselwörter zum Datensatz |
 | gmd:extent/gmd:EX_Extent/gmd:geographicElement/gmd:EX_GeographicBoundingBox | Räumliche Abdeckung des Datensatzes |
@@ -49,7 +49,6 @@ Die technischen Richtlinien zur Umsetzung von INSPIRE-Metadaten geben derzeit au
 | gmd:lineage/gmd:LI_Lineage/gmd:statement | Qualitätssicherungsverfahren |
 |gmd:accessConstraints/gmd:MD_RestrictionCode | Zugriffsbedingungen |
 | gmd:otherConstraints/gmx:Anchor | Detaillierung der Zugriffsbedingungen |
-| ./gmd:identificationInfo/*/gmd:resourceConstraints/*/gmd:useLimitation |  Limitierungen beim Zugriff |
 | gmd:pointOfContact/gmd:CI_ResponsibleParty/gmd:organisationName | Verantwortliche Stelle |
 | gmd:pointOfContact/gmd:CI_ResponsibleParty/gmd:contactInfo/gmd:CI_Contact/gmd:address/gmd:CI_Address/gmd:electronicMailAddress | Kontakt-E-Mailadresse |
 | gmd:pointOfContact/gmd:CI_ResponsibleParty/gmd:role/gmd:CI_RoleCode | Festlegung der Rolle der verantwortlichen Stelle |
@@ -58,19 +57,19 @@ Die technischen Richtlinien zur Umsetzung von INSPIRE-Metadaten geben derzeit au
 
 ## Näherer Vergleich der beiden Profile
 Die folgende Tabelle zeigt eine Zusammenschau der Pflichtelementen. Zusätzlich wurden die im jeweils anderen Profil optionalen Entsprechungen zu den Pflichtfeldern hinzugefügt.
-| DCAT-AP.de| Beschreibung | INSPIRE | Beschreibung | Bemerkung |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| foaf:Agent/foaf:name | Verantwortliche Stelle | gmd:pointOfContact/gmd:CI_ResponsibleParty/gmd:organisationName | Verantwortliche Stelle | |
-| skos:Concept/skos:prefLabel | Kategorie | ./gmd:identificationInfo[1]/*/gmd:topicCategory | Thema des Datensates | |
-| skos:ConceptScheme/dct:title | Kategorieschema | | | Keine Entsprechung vorhanden |
-| dcat:Catalog/dct:description | Katalogbeschreibung | | | Keine Entsprechung vorhanden |
-| dcat:Catalog/dct:publisher | Katalogbereitsteller | | | Keine Entsprechung vorhanden |
-| dcat:Catalog/dct:title | Katalogbezeichnung | | | Keine Entsprechung vorhanden |
-| dcat:CatalogRecord/dct:modified | Aktualisierungsdatum | gmd:MD_Metadata/gmd:dateStamp | Aktualisierungsdatum | |
-| dcat:CatalogRecord/foaf:primaryTopic | Verknüpfung mit der Datenstruktur | | | Keine Entsprechung vorhanden |
-| spdx:Checksum/spdx:checksumValue | Prüfsumme | | | Keine Entsprechung vorhanden |
-| spdx:Checksum/spdx:algorithm | Prüfsummenalgorithmus | | | keine Entsprechung vorhanden |
-| dcat:Dataset/dct:description | Datenstrukturbeschreibung | gmd:citation/gmd:CI_Citation/gmd:title | Titel der Ressource |  |
-| dcat:Dataset/dct:title | Datenstrukturbezeichnung |
-| dcat:Distribution/dcat:accessURL | Distribution | gmd:distributionInfo/*/gmd:transferOptions/*/gmd:onLine/gmd:CI_OnlineResource/gmd:linkage/gmd:URL | URL zum Datensatz | |
-| | | gmd:extent/gmd:EX_Extent/gmd:geographicElement/gmd:EX_GeographicBoundingBox | Räumliche Abdeckung des Datensatzes |
+
+| Feld DCAT-AP.de  | Beschreibung DCAT-AP.de | Verpflichtungsgrad (P,O) |
+| ------------- | ------------- | ------------- |
+| foaf:Agent/foaf:name | Verantwortliche Stelle ||
+| skos:Concept/skos:prefLabel | Kategorie ||
+| skos:ConceptScheme/dct:title | Kategorieschema ||
+| dcat:Catalog/dct:description | Katalogbeschreibung ||
+| dcat:Catalog/dct:publisher | Katalogbereitsteller ||
+| dcat:Catalog/dct:title | Katalogbezeichnung ||
+| dcat:CatalogRecord/dct:modified | Aktualisierungsdatum ||
+| dcat:CatalogRecord/foaf:primaryTopic | Verknüpfung mit der Datenstruktur ||
+| spdx:Checksum/spdx:checksumValue | Prüfsumme ||
+| spdx:Checksum/spdx:algorithm | Prüfsummenalgorithmus ||
+| dcat:Dataset/dct:description | Datenstrukturbeschreibung ||
+| dcat:Dataset/dct:title | Datenstrukturbezeichnung ||
+| dcat:Distribution/dcat:accessURL | Distribution ||

@@ -72,3 +72,22 @@ Die folgende Tabelle zeigt eine Zusammenschau der Pflichtelementen. Zusätzlich 
 | dcat:Dataset/dct:description | Datenstrukturbeschreibung | P | gmd:abstract | Beschreibung der Ressource | P |
 | dcat:Dataset/dct:title | Datenstrukturbezeichnung | P | | gmd:citation/gmd:CI_Citation/gmd:title | Titel der Ressource | P |
 | dcat:Distribution/dcat:accessURL | Distribution | P | gmd:distributionInfo/*/gmd:transferOptions/*/gmd:onLine/gmd:CI_OnlineResource/gmd:linkage/gmd:URL | URL zum Datensatz | P |
+| | | | | gmd:hierarchyLevel/gmd:MD_ScopeCode/@codeListValue | Typ der beschriebenen Ressource | P |
+| | | | | gmd:citation/gmd:CI_Citation/gmd:identifier/*/gmd:code | Identifikator für Datensatz | P |
+| | | | | gmd:language/gmd:LanguageCode | Sprache des Datensatzes | P |
+| | | | gmd:descriptiveKeywords/gmd:MD_Keywords/gmd:thesaurusName/gmd:CI_Citation | Katalog für Schlüsselwörter | P |
+| | | | gmd:descriptiveKeywords/gmd:MD_Keywords | Schlüsselwörter zum Datensatz | P |
+| | | | gmd:extent/gmd:EX_Extent/gmd:geographicElement/gmd:EX_GeographicBoundingBox | Räumliche Abdeckung des Datensatzes | P |
+| | | | gmd:referenceSystemInfo/gmd:MD_ReferenceSystem/gmd:referenceSystemIdentifier/gmd:RS_Identifier | Genutztes Koordinatenreferenzsystem | P |
+| | | | gmd:spatialRepresentationType/gmd:MD_SpatialRepresentationTypeCode | Geodatentyp | P |
+| | | | gmd:referenceSystemInfo/gmd:MD_ReferenceSystem/gmd:referenceSystemIdentifier/gmd:RS_Identifier | Genutztes temporales Referenzsystem | P |
+| | | | gmd:characterSet/gmd:MD_CharacterSetCode | Encoding | P |
+| | | | gmd:distributionFormat/gmd:MD_Format | Datenformat | P |
+| | | | gmd:citation/gmd:CI_Citation/gmd:date/gmd:CI_Date/gmd:date | Erstellungsdatum / letzte Revision | P |
+| | | | gmd:spatialResolution | Räumliche Auflösung | P |
+| | | | gmd:dataQualityInfo/gmd:DQ:DataQuality/gmd:report/gmd:DQ_DomainConsistency/gmd:result | Infos zur Datenqualität | P |
+| | | | gmd:lineage/gmd:LI_Lineage/gmd:statement | Qualitätssicherungsverfahren | P |
+| | | | gmd:accessConstraints/gmd:MD_RestrictionCode | Zugriffsbedingungen | P |
+| | | | gmd:otherConstraints/gmx:Anchor | Detaillierung der Zugriffsbedingungen | P |
+| | | | gmd:pointOfContact/gmd:CI_ResponsibleParty/gmd:contactInfo/gmd:CI_Contact/gmd:address/gmd:CI_Address/gmd:electronicMailAddress | Kontakt-E-Mailadresse |
+| | | | gmd:pointOfContact/gmd:CI_ResponsibleParty/gmd:role/gmd:CI_RoleCode | Festlegung der Rolle der verantwortlichen Stelle |

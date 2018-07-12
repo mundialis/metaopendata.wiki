@@ -80,8 +80,7 @@ Die folgende Tabelle zeigt eine Zusammenschau der Pflichtelementen. Zusätzlich 
 | - | - | - | gmd:characterSet/gmd:MD_CharacterSetCode | Encoding | P |
 | dct:format | Datenformat | O | gmd:distributionFormat/gmd:MD_Format | Datenformat | P |
 | dct:issued | Veröffentlichungsdatum | O | gmd:citation/gmd:CI_Citation/gmd:date/gmd:CI_Date/gmd:date | Erstellungsdatum / letzte Revision | P |
-| dcatde:politicalGe
-ocodingLevelURI | Ebene der geopolitischen Abdeckung | O | gmd:spatialResolution | Räumliche Auflösung | P |
+| dcatde:politicalGeocodingLevelURI | Ebene der geopolitischen Abdeckung | O | gmd:spatialResolution | Räumliche Auflösung | P |
 | dct:conformsTo | Application Profile der Daten | O | gmd:dataQualityInfo/gmd:DQ:DataQuality/gmd:report/gmd:DQ_DomainConsistency/gmd:result | Infos zur Datenqualität | P |
 | dcatde:qualityProcessURI | Qualitätssicherungsverfahren | O | gmd:lineage/gmd:LI_Lineage/gmd:statement | Qualitätssicherungsverfahren | P |
 | dct:rights | Nutzungsbestimmungen | O | gmd:accessConstraints/gmd:MD_RestrictionCode | Zugriffsbedingungen | P |

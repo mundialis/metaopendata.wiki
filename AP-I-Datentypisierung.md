@@ -12,3 +12,5 @@ Im Rahmen der Machbarkeitsstudie soll untersucht werden, wie Metadaten automatis
 | EU INSPIRE Geoportal | Geodaten | Das EU INSPIRE Geoportal ermöglicht die europaweite Recherche nach INSPIRE-konformen Geodaten und schließt damit auch die GDI-DE ein |
 | European Data Portal | Open Data / PSI | Das European Data Portal ermöglicht die EU-weite Recherche nach offenen Daten und PSI (Public Sector Information) und stellt damit quasi das europäische Pendant zu GovData dar. |
 | Copernicus? | Fernerkundungsdaten | ? | 
+
+Die o.a. Tabelle umfasst natürlich nicht alle vorhandenen Dateninfrastrukturen. Sie stellt eine Übersicht zu den für dieses Projekt relevanten Dateninfrastrukturen dar. Es stellt sich die Frage, welche Dateninfrastrukturen für eine nähere Datentypisierung herangezogen werden sollen. 

@@ -6,4 +6,6 @@ Im Rahmen der Machbarkeitsstudie soll untersucht werden, wie Metadaten automatis
 
 |Dateninfrastruktur|Domäne|Beschreibung|
 | --- | --- | --- |
-| asd | asd | asd |
+| mCLOUD | Daten aus dem BMVI Ressort | Die mCLOUD ist das Datenportal des BMVI und hält dazu entsprechende Metadaten zu offenen Daten aus den nachgeordneten Bereichen. Dazu gehören Geodaten, Wetterdaten, Verkehrsdaten, etc. |
+| GovData | Offene Verwaltungsdaten | Das GovData Portal ist das ein Portal des Bundes und der teilnehmenden Länder, welches die Recherche nach offenen Verwaltungsdaten aus allen Bereichen ermöglicht. |
+| Geoportal.de | Geodaten | Das Geoportal.de ist das Suchportal für Geodaten innerhalb der Geodateninfrastruktur Deutschland. |

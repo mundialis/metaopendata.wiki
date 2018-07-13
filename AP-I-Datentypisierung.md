@@ -9,3 +9,6 @@ Im Rahmen der Machbarkeitsstudie soll untersucht werden, wie Metadaten automatis
 | mCLOUD | Daten aus dem BMVI Ressort | Die mCLOUD ist das Datenportal des BMVI und hält dazu entsprechende Metadaten zu offenen Daten aus den nachgeordneten Bereichen. Dazu gehören Geodaten, Wetterdaten, Verkehrsdaten, etc. |
 | GovData | Offene Verwaltungsdaten | Das GovData Portal ist das ein Portal des Bundes und der teilnehmenden Länder, welches die Recherche nach offenen Verwaltungsdaten aus allen Bereichen ermöglicht. |
 | Geoportal.de | Geodaten | Das Geoportal.de ist das Suchportal für Geodaten innerhalb der Geodateninfrastruktur Deutschland. |
+| EU INSPIRE Geoportal | Geodaten | Das EU INSPIRE Geoportal ermöglicht die europaweite Recherche nach INSPIRE-konformen Geodaten und schließt damit auch die GDI-DE ein |
+| European Data Portal | Open Data / PSI | Das European Data Portal ermöglicht die EU-weite Recherche nach offenen Daten und PSI (Public Sector Information) und stellt damit quasi das europäische Pendant zu GovData dar. |
+| Copernicus? | Fernerkundungsdaten | ? | 

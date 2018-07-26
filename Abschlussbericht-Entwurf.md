@@ -22,7 +22,7 @@
   * AP III Deep-Learning
   * AP IV Entwicklung eines Proof of Concept
   * AP V Evaluation der Ergebnisse und Herausstellung des Verwertungspotentials
-* Projektergebnisse
+* [Projektergebnisse](https://github.com/mundialis/metaopendata/wiki/Bericht-Projektergebnisse)
 * Ausblick (zum weiteren Vorgehen)
 
 

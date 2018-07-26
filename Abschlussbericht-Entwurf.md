@@ -7,7 +7,7 @@
 * [Bericht Ergebnisse der Umfrage](https://github.com/mundialis/metaopendata/wiki/Bericht-Ergebnisse-der-Umfrage)
   * Nutzer
   * Anforderungen
-* Projektarchitektur
+* [Bericht Projektarchitektur](https://github.com/mundialis/metaopendata/wiki/Bericht-Projektarchitektur)
   * Softwarearchitektur
   * Schnittstellenarchitektur
   * Datenarchitektur 

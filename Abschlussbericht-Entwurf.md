@@ -4,7 +4,7 @@
   * Über dieses Dokument	
 * [Aufgabenstellung und Rahmenbedingungen Ausgangssituation](https://github.com/mundialis/metaopendata/wiki/Bericht-Aufgabenstellung-und-Rahmenbedingungen-Ausgangssituation)	
   * Innovationsbezug & Gesamtziel des Vorhabens	
-* [Ergebnisse der Umfrage](Ergebnisse der Umfrage) 
+* Ergebnisse der Umfrage
   * Nutzer
   * Anforderungen
 * Projektarchitektur

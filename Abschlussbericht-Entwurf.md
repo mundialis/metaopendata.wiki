@@ -11,7 +11,7 @@
   * Softwarearchitektur
   * Schnittstellenarchitektur
   * Datenarchitektur 
-* Deep-Learning-Komponente
+* [Bericht Deep-Learning-Komponente](https://github.com/mundialis/metaopendata/wiki/Bericht-Deep-Learning-Komponente)
   * ...
 * GeoNetworkOpenSource
   * Metadatenklassifizierung

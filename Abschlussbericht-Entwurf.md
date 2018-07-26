@@ -23,7 +23,7 @@
   * AP IV Entwicklung eines Proof of Concept
   * AP V Evaluation der Ergebnisse und Herausstellung des Verwertungspotentials
 * [Projektergebnisse](https://github.com/mundialis/metaopendata/wiki/Bericht-Projektergebnisse)
-* Ausblick (zum weiteren Vorgehen)
+* [Ausblick](https://github.com/mundialis/metaopendata/wiki/Bericht-Ausblick-(zum-weiteren-Vorgehen))
 
 
 

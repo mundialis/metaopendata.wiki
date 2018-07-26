@@ -13,7 +13,7 @@
   * Datenarchitektur 
 * [Bericht Deep-Learning-Komponente](https://github.com/mundialis/metaopendata/wiki/Bericht-Deep-Learning-Komponente)
   * ...
-* GeoNetworkOpenSource
+* [GeoNetworkOpenSource](https://github.com/mundialis/metaopendata/wiki/Bericht-GeoNetworkOpenSource)
   * Metadatenklassifizierung
   * Data-Harvesting
 * Projektverlauf und Ergebnisse

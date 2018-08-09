@@ -8,7 +8,7 @@
   * [Nutzer](https://github.com/mundialis/metaopendata/wiki/Nutzer)
   * [Anforderungen](https://github.com/mundialis/metaopendata/wiki/Anforderungen)
 * [Bericht Projektarchitektur](https://github.com/mundialis/metaopendata/wiki/Bericht-Projektarchitektur)
-  * Softwarearchitektur
+  * [Softwarearchitektur](https://github.com/mundialis/metaopendata/wiki/Softwarearchitektur)
   * Schnittstellenarchitektur
   * Datenarchitektur 
 * [Bericht Deep-Learning-Komponente](https://github.com/mundialis/metaopendata/wiki/Bericht-Deep-Learning-Komponente)

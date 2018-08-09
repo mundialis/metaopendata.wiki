@@ -3,7 +3,7 @@
 * [Bericht](Bericht-Einleitung)	
   * [Über dieses Dokument](https://github.com/mundialis/metaopendata/wiki/%C3%9Cber-dieses-Dokument)	
 * [Aufgabenstellung und Rahmenbedingungen Ausgangssituation](https://github.com/mundialis/metaopendata/wiki/Bericht-Aufgabenstellung-und-Rahmenbedingungen-Ausgangssituation)	
-  * Innovationsbezug & Gesamtziel des Vorhabens	
+  * [Innovationsbezug-&-Gesamtziel-des-Vorhabens](https://github.com/mundialis/metaopendata/wiki/Innovationsbezug-&-Gesamtziel-des-Vorhabens)
 * [Bericht Ergebnisse der Umfrage](https://github.com/mundialis/metaopendata/wiki/Bericht-Ergebnisse-der-Umfrage)
   * Nutzer
   * Anforderungen

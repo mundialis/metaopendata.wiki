@@ -1,4 +1,4 @@
-**# Inhalt**
+[AP I Datentypisierung](https://github.com/mundialis/metaopendata/wiki/AP-I-Datentypisierung)**# Inhalt**
 
 * [Bericht](Bericht-Einleitung)	
   * [Über dieses Dokument](https://github.com/mundialis/metaopendata/wiki/%C3%9Cber-dieses-Dokument)	

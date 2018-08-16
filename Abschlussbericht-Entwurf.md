@@ -16,7 +16,7 @@
 * [GeoNetworkOpenSource](https://github.com/mundialis/metaopendata/wiki/Bericht-GeoNetworkOpenSource)
   * [Metadatenklassifizierung](https://github.com/mundialis/metaopendata/wiki/Metadatenklassifizierung)
   * [Data-Harvesting](https://github.com/mundialis/metaopendata/wiki/Data-Harvesting)
-* Showcase - MetaOpenData Client
+* [Showcase-MetaOpenData Client](https://github.com/mundialis/metaopendata/wiki/Showcase---MetaOpenData-Client)
 * [Projektverlauf-und-Ergebnisse](https://github.com/mundialis/metaopendata/wiki/Bericht-Projektverlauf-und-Ergebnisse)
   * [AP I Datentypisierung](https://github.com/mundialis/metaopendata/wiki/AP-I-Datentypisierung)
   * [AP II Erarbeitung und Evaluation der Machbarkeit der möglichen Ansätze zur Metadatenautomatisierung](https://github.com/mundialis/metaopendata/wiki/AP-II-Erarbeitung-und-Evaluation-der-Machbarkeit-der-m%C3%B6glichen-Ans%C3%A4tze-zur-Metadatenautomatisierung)

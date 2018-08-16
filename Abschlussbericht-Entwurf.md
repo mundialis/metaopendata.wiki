@@ -1,4 +1,4 @@
-[AP I Datentypisierung](https://github.com/mundialis/metaopendata/wiki/AP-I-Datentypisierung)**# Inhalt**
+**# Inhalt**
 
 * [Bericht](Bericht-Einleitung)	
   * [Über dieses Dokument](https://github.com/mundialis/metaopendata/wiki/%C3%9Cber-dieses-Dokument)	
@@ -17,7 +17,7 @@
   * [Metadatenklassifizierung](https://github.com/mundialis/metaopendata/wiki/Metadatenklassifizierung)
   * [Data-Harvesting](https://github.com/mundialis/metaopendata/wiki/Data-Harvesting)
 * [Projektverlauf-und-Ergebnisse](https://github.com/mundialis/metaopendata/wiki/Bericht-Projektverlauf-und-Ergebnisse)
-  * AP I Datentypisierung
+  * [AP I Datentypisierung](https://github.com/mundialis/metaopendata/wiki/AP-I-Datentypisierung)
   * AP II Erarbeitung und Evaluation der Machbarkeit der möglichen Ansätze zur Metadatenautomatisierung
   * AP III Deep-Learning
   * AP IV Entwicklung eines Proof of Concept

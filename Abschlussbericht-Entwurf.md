@@ -25,13 +25,3 @@
 * [Projektergebnisse](https://github.com/mundialis/metaopendata/wiki/Bericht-Projektergebnisse)
 * [Ausblick](https://github.com/mundialis/metaopendata/wiki/Bericht-Ausblick-(zum-weiteren-Vorgehen))
 
-
-
-## Einleitung
-### Über dieses Dokument
-[tbd]
-
-## Aufgabenstellung und Rahmenbedingungen
-### Ausgangssituation
-
-### Innovationsbezug & Gesamtziel des Vorhabens

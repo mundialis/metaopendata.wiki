@@ -20,7 +20,7 @@
   * [AP I Datentypisierung](https://github.com/mundialis/metaopendata/wiki/AP-I-Datentypisierung)
   * [AP II Erarbeitung und Evaluation der Machbarkeit der möglichen Ansätze zur Metadatenautomatisierung](https://github.com/mundialis/metaopendata/wiki/AP-II-Erarbeitung-und-Evaluation-der-Machbarkeit-der-m%C3%B6glichen-Ans%C3%A4tze-zur-Metadatenautomatisierung)
   * [AP III Deep-Learning](https://github.com/mundialis/metaopendata/wiki/AP-III-Deep-Learning)
-  * AP IV Entwicklung eines Proof of Concept
+  * [AP IV Entwicklung eines Proof-of-Concept](https://github.com/mundialis/metaopendata/wiki/AP-IV-Entwicklung-eines-Proof-of-Concept)
   * AP V Evaluation der Ergebnisse und Herausstellung des Verwertungspotentials
 * [Projektergebnisse](https://github.com/mundialis/metaopendata/wiki/Bericht-Projektergebnisse)
 * [Ausblick](https://github.com/mundialis/metaopendata/wiki/Bericht-Ausblick-(zum-weiteren-Vorgehen))

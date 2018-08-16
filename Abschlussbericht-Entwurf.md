@@ -10,7 +10,7 @@
 * [Bericht Projektarchitektur](https://github.com/mundialis/metaopendata/wiki/Bericht-Projektarchitektur)
   * [Softwarearchitektur](https://github.com/mundialis/metaopendata/wiki/Softwarearchitektur)
   * [Schnittstellenarchitektur](https://github.com/mundialis/metaopendata/wiki/Schnittstellenarchitektur)
-  * Datenarchitektur 
+  * [Datenarchitektur](https://github.com/mundialis/metaopendata/wiki/Datenarchitektur)
 * [Bericht Deep-Learning-Komponente](https://github.com/mundialis/metaopendata/wiki/Bericht-Deep-Learning-Komponente)
   * ...
 * [GeoNetworkOpenSource](https://github.com/mundialis/metaopendata/wiki/Bericht-GeoNetworkOpenSource)

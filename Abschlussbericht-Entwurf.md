@@ -14,8 +14,8 @@
 * [Bericht Deep-Learning-Komponente](https://github.com/mundialis/metaopendata/wiki/Bericht-Deep-Learning-Komponente)
   * ...
 * [GeoNetworkOpenSource](https://github.com/mundialis/metaopendata/wiki/Bericht-GeoNetworkOpenSource)
-  * Metadatenklassifizierung
-  * Data-Harvesting
+  * [Metadatenklassifizierung](https://github.com/mundialis/metaopendata/wiki/Metadatenklassifizierung)
+  * [Data-Harvesting](https://github.com/mundialis/metaopendata/wiki/Data-Harvesting)
 * [Projektverlauf-und-Ergebnisse](https://github.com/mundialis/metaopendata/wiki/Bericht-Projektverlauf-und-Ergebnisse)
   * AP I Datentypisierung
   * AP II Erarbeitung und Evaluation der Machbarkeit der möglichen Ansätze zur Metadatenautomatisierung

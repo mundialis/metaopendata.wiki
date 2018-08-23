@@ -4,7 +4,7 @@
   * [Über dieses Dokument](https://github.com/mundialis/metaopendata/wiki/%C3%9Cber-dieses-Dokument)	
 * [Aufgabenstellung und Rahmenbedingungen Ausgangssituation](https://github.com/mundialis/metaopendata/wiki/Bericht-Aufgabenstellung-und-Rahmenbedingungen-Ausgangssituation)	
   * [Innovationsbezug & Gesamtziel des Vorhabens](https://github.com/mundialis/metaopendata/wiki/Innovationsbezug-&-Gesamtziel-des-Vorhabens)
-* [Bericht Ergebnisse der Umfrage](https://github.com/mundialis/metaopendata/wiki/Bericht-Ergebnisse-der-Umfrage)
+* [Umfrage zu Metadaten](https://github.com/mundialis/metaopendata/wiki/Umfrage-zu-Metadaten) 
   * [Nutzer](https://github.com/mundialis/metaopendata/wiki/Nutzer)
   * [Anforderungen](https://github.com/mundialis/metaopendata/wiki/Anforderungen)
 * [Bericht Projektarchitektur](https://github.com/mundialis/metaopendata/wiki/Bericht-Projektarchitektur)

@@ -1,4 +1,4 @@
-(Tabellen hier reinladen aus der Umfrageauswertung - "Auswertung_Umfrage")
+_(Tabellen hier reinladen aus der Umfrageauswertung - "Auswertung_Umfrage")_
 
 
 Der Rücklauf zur Umfrage (Sachstrand 30.06.2018) betrug insgesamt 38 Teilnehmende. Im Folgenden werden einige Haupterkenntnisse aus der Umfrage zusammengefasst. Die Prozentangaben (gerundet) beziehen sich stets auf den Anteil der Antwortenden an der Gesamtzahl der Antwortenden (38). Die vollständige Auswertung der Umfrage befinden sich in der Anlage X.

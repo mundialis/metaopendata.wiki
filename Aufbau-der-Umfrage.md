@@ -1,0 +1,10 @@
+Die Umfrage ist in insgesamt fünf Teile gegliedert. Insgesamt besteht die Umfrage aus 18 Fragen, davon sechs mit Einfachantwortmöglichkeit, drei mit  Mehrfachantwortmöglichkeit, acht freie Textfelder, und eine numerische Eingabe.
+
+Der einleitende Teil informiert die Teilnehmenden über die Zielsetzung und den Zweck der Umfrage. 
+Im zweiten Teil („Allgemeine Fragen“) können Angaben über die Organisation des Umfrageteilnehmers gestellt, um bei der Auswertung einen Überblick über die Nutzerkategorie und die jeweiligen Arbeitsfelder der Teilnehmenden zu erhalten. 
+
+Im dritten Themenblock („Fragen zur Nutzung von Daten“) werden Fragen über die Nutzung von Daten im allgemeinen ergänzt. Hierzu werden insbesondere die genutzten Datenformate, wie beispielsweise *.XLS oder *.CSV evaluiert. Die hier frei einzufügenden Formate können aus den verschiedensten Datenbereichen stammen (Geodaten, Wetterdaten u. v. m.). Ergänzend werden auch die unterschiedlichen Themenfelder erfragt, in denen Daten verwendet werden, sowie die Häufigkeit der Nutzung dieser Daten in Projekten.
+
+Im vierten Themenbereich („Fragen zur Nutzung und Anforderungen an Metadaten“) wird konkret das Thema Metadaten abgefragt. Hier soll in Erfahrung gebracht werden, ob und wie Metadaten von den verschiedenen Teilnehmern genutzt werden (bspw. zum Auffinden oder Beurteilen der Daten) oder ob die Teilnehmer sogar selber Metadaten erstellen (bspw. als datenhaltende Stelle). Zusätzlich spielen auch die Kriterien zur Beurteilung der Eignung von Daten eine wichtige Rolle, um weitere Erkenntnisse hinsichtlich des Designs von MetaOpenData zu gewinnen. Eine zentrale Frage in diesem Kontext ist, welche Informationen (Metadaten) über Daten bislang fehlen. Dazu konnten die Teilnehmenden sowohl über vordefinierte Antworten (Mehrfachauswahl) als auch durch freie Texteingabe Angaben machen.
+
+Im letzten Umfrageabschnitt („Kommentare“) haben die Teilnehmenden die Möglichkeit, durch freie Texteingabe weitere Hinweise oder Anregungen zu hinterlassen.

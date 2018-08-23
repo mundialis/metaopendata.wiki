@@ -9,7 +9,7 @@
   * [Zielgruppe](https://github.com/mundialis/metaopendata/wiki/Zielgruppe)
   * [Technische Realisierung](https://github.com/mundialis/metaopendata/wiki/Technische-Realisierung)
   * [Aufbau der Umfrage](https://github.com/mundialis/metaopendata/wiki/Aufbau-der-Umfrage)
-  * Eregbnisse
+  * [Ergebnisse der Umfrage](https://github.com/mundialis/metaopendata/wiki/Ergebnisse-der-Umfrage)
 * [Bericht Projektarchitektur](https://github.com/mundialis/metaopendata/wiki/Bericht-Projektarchitektur)
   * [Softwarearchitektur](https://github.com/mundialis/metaopendata/wiki/Softwarearchitektur)
   * [Schnittstellenarchitektur](https://github.com/mundialis/metaopendata/wiki/Schnittstellenarchitektur)

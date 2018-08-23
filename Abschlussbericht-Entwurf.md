@@ -5,10 +5,10 @@
 * [Aufgabenstellung und Rahmenbedingungen Ausgangssituation](https://github.com/mundialis/metaopendata/wiki/Bericht-Aufgabenstellung-und-Rahmenbedingungen-Ausgangssituation)	
   * [Innovationsbezug & Gesamtziel des Vorhabens](https://github.com/mundialis/metaopendata/wiki/Innovationsbezug-&-Gesamtziel-des-Vorhabens)
 * [Umfrage zu Metadaten](https://github.com/mundialis/metaopendata/wiki/Umfrage-zu-Metadaten) 
-  * Zielsetzung
-  * Zielgruppe
-  * Technische Realisierung
-  * Aufbau der Umfrage
+  * [Zielsetzung](https://github.com/mundialis/metaopendata/wiki/Zielsetzung)
+  * [Zielgruppe](https://github.com/mundialis/metaopendata/wiki/Zielgruppe)
+  * [Technische Realisierung](https://github.com/mundialis/metaopendata/wiki/Technische-Realisierung)
+  * [Aufbau der Umfrage](https://github.com/mundialis/metaopendata/wiki/Aufbau-der-Umfrage)
   * Eregbnisse
 * [Bericht Projektarchitektur](https://github.com/mundialis/metaopendata/wiki/Bericht-Projektarchitektur)
   * [Softwarearchitektur](https://github.com/mundialis/metaopendata/wiki/Softwarearchitektur)

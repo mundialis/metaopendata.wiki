@@ -1,1 +1,3 @@
-...
+_Hier Flyer einfügen_
+
+Für Werbezwecke und zur Projektvorstellung wurde der oben abgebildete, sechsseitige Flyer erstellt. Dieser stellt in kurzen Worten das Projekt MetaOpenData sowie die Ziele vor. Hierfür wurden unter Anderem auch die Ergebnisse aus der bereits oben beschriebenenen Umfrage ausgewertet und mit eingearbeitet. Auch eine Skizze der vollständigen Projektarchitektur wird geziegt und beschrieben, um auch Interessenten über die technische Umsetzung zu informieren. Alle Partner (Sopra Steria, mundialis sowie das BMVI), Kontaktdaten sowie die Prjekthomepage erscheinen auf der letzten Seite des Fylers.

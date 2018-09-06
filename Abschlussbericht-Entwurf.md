@@ -10,7 +10,6 @@
   * [Technische Realisierung](https://github.com/mundialis/metaopendata/wiki/Technische-Realisierung)
   * [Aufbau der Umfrage](https://github.com/mundialis/metaopendata/wiki/Aufbau-der-Umfrage)
   * [Ergebnisse der Umfrage](https://github.com/mundialis/metaopendata/wiki/Ergebnisse-der-Umfrage)
-* [Bericht Deep-Learning-Komponente](https://github.com/mundialis/metaopendata/wiki/Bericht-Deep-Learning-Komponente)
 * [GeoNetworkOpenSource](https://github.com/mundialis/metaopendata/wiki/Bericht-GeoNetworkOpenSource)
   * [Metadatenklassifizierung](https://github.com/mundialis/metaopendata/wiki/Metadatenklassifizierung)
   * [Data-Harvesting](https://github.com/mundialis/metaopendata/wiki/Data-Harvesting)

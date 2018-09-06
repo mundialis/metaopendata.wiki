@@ -1,3 +1,5 @@
+_Benötigen wir die ausführliche Beschreibung des Projektvorhabens hier noch?_
+
 Der freie und unbeschränkte Zugang zu Daten ist das zentrale Element des Open Data Gedankens.
 Dieses Ziel ist durch alleinige Bereitstellung von Daten nicht zu erreichen, denn die bereitgestellten
 Daten müssen für Interessierte Nutzer auch auffindbar sein. „Ein Leitgedanke des mFUNDs besteht

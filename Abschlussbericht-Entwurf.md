@@ -25,7 +25,7 @@
     * [Softwarearchitektur](https://github.com/mundialis/metaopendata/wiki/Softwarearchitektur)
     * [Schnittstellenarchitektur](https://github.com/mundialis/metaopendata/wiki/Schnittstellenarchitektur)
     * [Datenarchitektur](https://github.com/mundialis/metaopendata/wiki/Datenarchitektur)
-* [Projektergebnisse](https://github.com/mundialis/metaopendata/wiki/Bericht-Projektergebnisse)
+* [Zusammenfassung Projektergebnisse](https://github.com/mundialis/metaopendata/wiki/Zusammenfassung-Projektergebnisse)
 * [Werbeflyer MetaOpenData (Projektbeschreibung)](https://github.com/mundialis/metaopendata/wiki/Werbeflyer-MetaOpenData-(Projektbeschreibung))
 * [Ausblick](https://github.com/mundialis/metaopendata/wiki/Bericht-Ausblick-(zum-weiteren-Vorgehen))
 

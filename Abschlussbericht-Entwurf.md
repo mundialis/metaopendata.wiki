@@ -16,7 +16,7 @@
   * [Metadatenklassifizierung](https://github.com/mundialis/metaopendata/wiki/Metadatenklassifizierung)
   * [Data-Harvesting](https://github.com/mundialis/metaopendata/wiki/Data-Harvesting)
 * [Showcase MetaOpenData-Client](https://github.com/mundialis/metaopendata/wiki/Showcase---MetaOpenData-Client)
-* [Projektverlauf](https://github.com/mundialis/metaopendata/wiki/Projektverlauf)
+* [Projektverlauf](https://github.com/mundialis/metaopendata/wiki/Bericht-Projektverlauf)
   * [AP I Datentypisierung](https://github.com/mundialis/metaopendata/wiki/AP-I-Datentypisierung)
   * [AP II Erarbeitung und Evaluation der Machbarkeit der möglichen Ansätze zur Metadatenautomatisierung](https://github.com/mundialis/metaopendata/wiki/AP-II-Erarbeitung-und-Evaluation-der-Machbarkeit-der-m%C3%B6glichen-Ans%C3%A4tze-zur-Metadatenautomatisierung)
   * [AP III Deep-Learning](https://github.com/mundialis/metaopendata/wiki/AP-III-Deep-Learning)

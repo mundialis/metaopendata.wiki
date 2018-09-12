@@ -12,6 +12,7 @@
   * [Ergebnisse der Umfrage](https://github.com/mundialis/metaopendata/wiki/Ergebnisse-der-Umfrage)
 * [Projektverlauf](https://github.com/mundialis/metaopendata/wiki/Bericht-Projektverlauf)
   * [AP I Datentypisierung](https://github.com/mundialis/metaopendata/wiki/AP-I-Datentypisierung)
+    * [Dateninfrastrukturen](https://github.com/mundialis/metaopendata/wiki/Dateninfrastrukturen)
     * [Metadatenklassifizierung](https://github.com/mundialis/metaopendata/wiki/Metadatenklassifizierung)
     * [Data-Harvesting](https://github.com/mundialis/metaopendata/wiki/Data-Harvesting)
     * [GeoNetworkOpenSource](https://github.com/mundialis/metaopendata/wiki/Bericht-GeoNetworkOpenSource)

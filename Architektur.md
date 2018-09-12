@@ -28,6 +28,8 @@
   * Datenbank	
   * Mengengerüst	
 
+_**Kapitel Einleitung und Aufgabenstellung und Rahmenbedingungen gehören m.E. in die Einleitung des Gesamtdokumentes **_
+
 ## Einleitung
 ### Über dieses Dokument
 Die Beschreibung der Architektur soll aufzeigen, wie das Projektziel, die automatisierte Erfassung von Metadaten, technisch umgesetzt werden kann. 

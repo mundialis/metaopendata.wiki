@@ -17,6 +17,8 @@
     * [Data-Harvesting](https://github.com/mundialis/metaopendata/wiki/Data-Harvesting)
     * [GeoNetworkOpenSource](https://github.com/mundialis/metaopendata/wiki/Bericht-GeoNetworkOpenSource)
   * [AP II Erarbeitung und Evaluation der Machbarkeit der möglichen Ansätze zur Metadatenautomatisierung](https://github.com/mundialis/metaopendata/wiki/AP-II-Erarbeitung-und-Evaluation-der-Machbarkeit-der-m%C3%B6glichen-Ans%C3%A4tze-zur-Metadatenautomatisierung)
+    * Datenbetrachtung zur Metadatenerstellung
+    * KI-Ansatz zur Metadatenerstellung
   * [AP III Deep-Learning](https://github.com/mundialis/metaopendata/wiki/AP-III-Deep-Learning)
     * [Bericht Deep-Learning-Komponente](https://github.com/mundialis/metaopendata/wiki/Bericht-Deep-Learning-Komponente)
   * [AP IV Entwicklung eines Proof-of-Concept](https://github.com/mundialis/metaopendata/wiki/AP-IV-Entwicklung-eines-Proof-of-Concept)

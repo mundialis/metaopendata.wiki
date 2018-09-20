@@ -7,7 +7,7 @@ Im Rahmen der Machbarkeitsstudie soll untersucht werden, wie Metadaten automatis
 | Geoportal.de | Geodaten | Das Geoportal.de ist das Suchportal für Geodaten innerhalb der Geodateninfrastruktur Deutschland. |
 | EU INSPIRE Geoportal | Geodaten | Das EU INSPIRE Geoportal ermöglicht die europaweite Recherche nach INSPIRE-konformen Geodaten und schließt damit auch die GDI-DE ein |
 | European Data Portal | Open Data / PSI | Das European Data Portal ermöglicht die EU-weite Recherche nach offenen Daten und PSI (Public Sector Information) und stellt damit quasi das europäische Pendant zu GovData dar. |
-| Copernicus | Fernerkundungsdaten und daraus abgeleitete Informationsprodukte, Open Data | Copernicus ist das  Erdbeobachtungsprogramm der Europäischen Kommission. Es liefert Erdbeobachtungsdaten für den Umweltschutz, zur Klimaüberwachung, zur Einschätzung von Naturkatastrophen und für andere gesellschaftliche Aufgaben | 
+| Copernicus | Fernerkundungsdaten und daraus abgeleitete Geodaten, Open Data | Copernicus ist das  Erdbeobachtungsprogramm der Europäischen Kommission. Es liefert Erdbeobachtungsdaten für den Umweltschutz, zur Klimaüberwachung, zur Einschätzung von Naturkatastrophen und für andere gesellschaftliche Aufgaben | 
 
 Die o.a. Tabelle umfasst natürlich nicht alle vorhandenen Dateninfrastrukturen. Sie stellt eine Übersicht zu den für dieses Projekt relevanten Dateninfrastrukturen dar. Es stellt sich die Frage, welche Dateninfrastrukturen für eine nähere Datentypisierung herangezogen werden sollen. 
 

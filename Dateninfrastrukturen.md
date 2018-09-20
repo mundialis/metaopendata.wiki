@@ -10,5 +10,6 @@ Im Rahmen der Machbarkeitsstudie soll untersucht werden, wie Metadaten automatis
 | Copernicus | Fernerkundungsdaten und daraus abgeleitete Geodaten, Open Data | Copernicus ist das  Erdbeobachtungsprogramm der Europäischen Kommission. Es liefert Erdbeobachtungsdaten für den Umweltschutz, zur Klimaüberwachung, zur Einschätzung von Naturkatastrophen und für andere gesellschaftliche Aufgaben | 
 | GeoSeaPortal des BSH | Offene und geschlossene Geobasis- und Geofachdaten des BSH | Zentraler Einstiegspunkt in die Geodateninfrastruktur des BSH (GDI-BSH) und zugleich zentrale Zuganger zu allen Geodaten des BSH für interne und externe Nutzerinnen und Nutzer  |
 | MDI-DE | Geodaten | Marine Dateninfrastruktur Deutschland ist das Suchportal für Geodaten und Informationen aus dem Küsteningenieurwesen, dem Küstengewässer-schutz, dem Meeresumweltschutz und dem Meeresnaturschutz |
+| Geoportal der BfG | Geodaten | Das Geoportal der BfG erschließt neben BfG Daten auch Datenbestände der BfG Partner aus dem Verkehrs- und Umweltbereich |
 
 Die o.a. Tabelle umfasst natürlich nicht alle vorhandenen Dateninfrastrukturen. Sie stellt eine Übersicht zu den für dieses Projekt relevanten Dateninfrastrukturen dar. Es stellt sich die Frage, welche Dateninfrastrukturen für eine nähere Datentypisierung herangezogen werden sollen. 
